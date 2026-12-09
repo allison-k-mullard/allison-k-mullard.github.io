@@ -2,7 +2,7 @@
 title: 'Allison K. Mullard<span style="display: block; font-size: 0.42em; font-weight: 400; opacity: 0.85; margin-top: 0.15em; margin-bottom: 0.35em; letter-spacing: 0.02em;">(née Carpenter)</span>'
 subtitle: 'DPhil Candidate, Politics<br><span class="profile-affiliation">Department of Politics and International Relations<br>Linacre College, University of Oxford</span><span class="profile-email"><a href="mailto:allison.carpenter@politics.ox.ac.uk">allison.carpenter@politics.ox.ac.uk</a></span>'
 description-meta: "Academic Profile and Teaching Resources Website for Allison K. Mullard"
-image: "files/images/carpenter-profile-2025.PNG"
+image: "files/images/carpenter-profile-2025.png"
 page-navigation: false
 toc: false
 page-layout: full
