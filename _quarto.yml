@@ -94,12 +94,12 @@ website:
   reader-mode: false
   draft-mode: unlinked
   
-  repo-url: https://github.com
+  repo-url: https://allison-k-mullard.github.io
   
   open-graph: true
   twitter-card: true 
   
-  site-url: "https://github.io"
+  site-url: "https://allison-k-mullard.github.io"
   
   google-analytics:
     tracking-id: ""
