@@ -1,0 +1,58 @@
+---
+pagetitle: "Politics Research Colloquium"
+description-meta: "Termly speaker schedule, seminar details, and past sessions for the Politics Research Colloquium at Oxford"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Politics Research Colloquium</h2>
+  <span class="section-kicker">University of Oxford · DPIR</span>
+</div>
+
+::: {.paper-entry}
+**Series Overview & Logistics**  
+<span class="paper-meta">Department of Politics and International Relations · *Held Termly (Michaelmas, Hilary & Trinity)* · Organizer: Allison K. Mullard</span>
+
+<div class="paper-links">
+  <a href="mailto:allison.carpenter@politics.ox.ac.uk"><i class="bi bi-envelope"></i> Contact Organizer</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>About the Colloquium</summary>
+  <p>A termly speaker and workshop series bringing together graduate researchers and guest scholars to present ongoing work across comparative politics, political economy, and institutional analysis. Sessions include a formal presentation followed by open Q&amp;A and discussion.</p>
+  <p><strong>Time &amp; Venue:</strong> Fridays in term time, 12:30–14:00, DPIR Manor Road Building, Seminar Room C (unless otherwise noted). Open to members of the University.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Term Schedules</h2>
+  <span class="section-kicker">Click Any Term to Expand</span>
+</div>
+
+<details open class="paper-entry">
+<summary class="topic-summary">Hilary Term 2027 (Upcoming)</summary>
+<div class="topic-body">
+<span class="paper-meta">January – March 2027 · <em>Fridays, 12:30–14:00 · Manor Road Building, Seminar Room C</em></span>
+<p>The Hilary Term 2027 speaker schedule is currently being finalized and will be posted prior to Week 1.</p>
+</div>
+</details>
+
+<details class="paper-entry">
+<summary class="topic-summary">Michaelmas Term 2026</summary>
+<div class="topic-body">
+<span class="paper-meta">October – December 2026 · <em>Archive</em></span>
+<ul>
+  <li><strong>Week 1 (October 16):</strong> <a href="https://www.politics.ox.ac.uk/person/andreu-casas" target="_blank">Andreu Casas</a> (Oxford Internet Institute, University of Oxford) — <em>"Comparing High-Quality News Boost against Standard Misinformation Interventions"</em></li>
+  <li><strong>Week 2 (October 23):</strong> <a href="https://keough.nd.edu/about/faculty-staff-directory/alexander-kustov/" target="_blank">Alexander Kustov</a> (Keough School of Global Affairs, University of Notre Dame) — <em>"Immigration for Realists: Why the Experts Lost Their Credibility and How We Can Win It Back"</em></li>
+  <li><strong>Week 3 (October 30):</strong> <a href="https://www.area-studies.ox.ac.uk/people/jody-la-porte" target="_blank">Jody LaPorte</a> (Lincoln College and OSGA, University of Oxford) — <em>"Power from the People: How Autocrats Use Referendums to Generate Support for Controversial Policies"</em></li>
+  <li><strong>Week 4 (November 6):</strong> <a href="https://www.kcl.ac.uk/people/theo-serlin" target="_blank">Theo Serlin</a> (Department of Political Economy, King's College London) — <em>"Trade Policy Under Legislative Subsidy: Lobbying Allies and Spatial Spillovers"</em></li>
+  <li><strong>Week 5 (November 13):</strong> <a href="https://www.politics.ox.ac.uk/person/jane-green" target="_blank">Jane Green</a> (Nuffield College, University of Oxford) — <em>"When the National Economy becomes Personal: Why and When Pocketbook Losses Amplify the National Economic Vote"</em></li>
+  <li><strong>Week 6 (November 20):</strong> <a href="https://harris.uchicago.edu/directory/austin-wright" target="_blank">Austin Wright</a> (Harris School of Public Policy, University of Chicago) — <em>"The Economic Origins and Consequences of Territorial Control"</em></li>
+  <li><strong>Week 7 (November 24):</strong> <a href="https://politicalscience.yale.edu/people/isabela-mares" target="_blank">Isabela Mares</a> (Department of Political Science, Yale University) — <em>"The Politics of Democratic Defense"</em> <em>(Co-Sponsored with Nuffield College)</em></li>
+  <li><strong>Week 7 (November 27):</strong> <a href="https://www.gov.harvard.edu/directory/peter-a-hall/" target="_blank">Peter A. Hall</a> (Department of Government, Harvard University) — <em>"Governing Growth: The Postwar Transformations of Capitalism and Democracy"</em></li>
+  <li><strong>Week 8 (December 4):</strong> <a href="https://www.politics.ox.ac.uk/person/azim-wazeer" target="_blank">Azim Wazeer</a> (St. Antony's College, Oxford) — <em>"Autocratic Media Coverage of State Elites in Crisis"</em></li>
+</ul>
+</div>
+</details>
+
+&nbsp;

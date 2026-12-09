@@ -1,0 +1,43 @@
+---
+title: 'Allison K. Mullard<span style="display: block; font-size: 0.42em; font-weight: 400; opacity: 0.85; margin-top: 0.15em; margin-bottom: 0.35em; letter-spacing: 0.02em;">(geb. Carpenter)</span>'
+subtitle: 'Doktorandin (DPhil) in Politikwissenschaft<br><span class="profile-affiliation">Department of Politics and International Relations<br>Universität Oxford</span><span class="profile-email"><a href="mailto:allison.carpenter@politics.ox.ac.uk">allison.carpenter@politics.ox.ac.uk</a></span>'
+description-meta: "Akademisches Profil und Lehrressourcen von Allison K. Mullard"
+image: "../files/images/carpenter-profile-2025.PNG"
+page-navigation: false
+toc: false
+page-layout: full
+
+about:
+  id: hero-heading
+  template: trestles
+  image-width: 11em
+  image-shape: round
+  links:
+    - icon: bank
+      text: Oxford-Profil
+      href: https://www.politics.ox.ac.uk/person/allison-k-carpenter
+      target: _blank
+---
+
+:::{#hero-heading}
+
+**Ich bin Doktorandin (DPhil) in Politikwissenschaft** am Linacre College der Universität Oxford. Meine Dissertation untersucht Überlebensmechanismen, mit denen demokratische Institutionen illiberaler und autoritärer Vereinnahmung widerstehen.
+
+Mein aktuelles Forschungsprojekt widmet sich der Europäischen Union. Mit einem Mixed-Methods-Ansatz analysiere ich die institutionellen Reaktionen der EU auf den Widerstand gegen den Europäischen Grünen Deal, insbesondere im Hinblick auf die Gemeinsame Agrarpolitik und die Bauernproteste von 2024.
+
+Vor meinem Wechsel nach Oxford erwarb ich einen Master in Sozialwissenschaften an der Humboldt-Universität zu Berlin, einen Master in Politikwissenschaft an der University of North Carolina at Chapel Hill sowie einen Doppel-Bachelor in Europäischer Politik und Betriebswirtschaftslehre an der UNC Chapel Hill und der Kenan-Flagler Business School.
+
+## Forschungsschwerpunkte
+
+- Politik der Europäischen Union und Europas
+- Vergleichende Politische Ökonomie
+- Nachhaltige demokratische Transitionen
+
+## Akademischer Werdegang
+
+- **Doktorandin (DPhil) in Politikwissenschaft**, Universität Oxford *(Aktuell)*
+- **Master in Sozialwissenschaften**, Humboldt-Universität zu Berlin *(2025)*
+- **Master in Politikwissenschaft**, University of North Carolina at Chapel Hill *(2024)*
+- **Bachelor in Europäischer Politik**, University of North Carolina at Chapel Hill *(2022)*
+- **Bachelor in Betriebswirtschaftslehre**, Kenan-Flagler Business School *(2022)*
+:::

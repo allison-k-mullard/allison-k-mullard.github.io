@@ -1,0 +1,29 @@
+---
+pagetitle: "Curriculum Vitae"
+description-meta: "Curriculum Vitae of Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Curriculum Vitae</h2>
+  <span class="section-kicker">CV</span>
+</div>
+
+::: {.paper-entry}
+**Allison K. Mullard (née Carpenter)**  
+<span class="paper-meta">Updated December 2026 · *PDF Format*</span>
+
+<div class="paper-links">
+  <a href="files/Mullard-CV.pdf" download><i class="bi bi-download"></i> Download CV (PDF)</a>
+  <a href="files/Mullard-CV.pdf" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Open in New Tab</a>
+</div>
+
+<div class="cv-viewer-frame">
+  <iframe src="files/Mullard-CV.pdf#view=FitH" width="100%" height="850px" title="Curriculum Vitae of Allison K. Mullard">
+    <p>Your browser does not support inline PDFs. You can <a href="files/Mullard-CV.pdf" download>download the PDF directly here</a>.</p>
+  </iframe>
+</div>
+:::
+
+&nbsp;
+

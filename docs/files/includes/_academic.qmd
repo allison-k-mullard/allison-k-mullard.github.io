@@ -1,0 +1,131 @@
+
+<!-- 
+Load Academicons v1: https://jpswalsh.github.io/academicons/
+-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+
+
+<!---
+The following code are needed to show dimension citation and altmetrics.
+https://api.altmetric.com/embeds.html
+https://badge.dimensions.ai/
+--->
+
+<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+
+<script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const path = window.location.pathname;
+  const base = "https://github.io";
+  const match = path.match(/^\/(es|fr|de)(\/|$)/);
+  const lang = match ? match[1] : "en";
+
+  let file = path.replace(/^\/(es|fr|de)(\/|$)/, "/").replace(/^\//, "");
+  if (!file || file.endsWith("/")) file = "index.html";
+
+  const translatedPages = [
+    "index.html",
+    "publications.html",
+    "policy.html",
+    "projects.html",
+    "teaching.html"
+  ];
+  const targetFile = translatedPages.includes(file) ? file : "index.html";
+
+  // 1. Inject Google hreflang SEO tags
+  const langs = {
+    en: "/" + targetFile,
+    es: "/es/" + targetFile,
+    fr: "/fr/" + targetFile,
+    de: "/de/" + targetFile
+  };
+  Object.entries(langs).forEach(([code, p]) => {
+    const link = document.createElement("link");
+    link.rel = "alternate";
+    link.hreflang = code;
+    link.href = base + p;
+    document.head.appendChild(link);
+  });
+  const xdef = document.createElement("link");
+  xdef.rel = "alternate";
+  xdef.hreflang = "x-default";
+  xdef.href = base + "/" + targetFile;
+  document.head.appendChild(xdef);
+
+  // 2. Point the Language Switcher to the matching page in each language
+  const langTargets = {
+    English: "/" + targetFile,
+    "Español": "/es/" + targetFile,
+    "Français": "/fr/" + targetFile,
+    Deutsch: "/de/" + targetFile
+  };
+  document.querySelectorAll(".navbar-nav .dropdown-item").forEach(el => {
+    const txt = el.textContent.trim();
+    if (langTargets[txt]) {
+      el.setAttribute("href", langTargets[txt]);
+    }
+  });
+
+  // 3. When in ES/FR/DE, translate navbar labels and keep translated links in-language
+  if (lang === "en") return;
+
+  const labels = {
+    es: {
+      About: "Acerca de",
+      Research: "Investigación",
+      "Academic Papers": "Artículos Académicos",
+      "Policy & Op-Eds": "Política y Opinión",
+      Data: "Datos",
+      Teaching: "Docencia",
+      "Overview & Resources": "Resumen y Recursos",
+      EN: "ES"
+    },
+    fr: {
+      About: "À propos",
+      Research: "Recherche",
+      "Academic Papers": "Articles Académiques",
+      "Policy & Op-Eds": "Politique et Tribunes",
+      Data: "Données",
+      Teaching: "Enseignement",
+      "Overview & Resources": "Aperçu et Ressources",
+      EN: "FR"
+    },
+    de: {
+      About: "Über mich",
+      Research: "Forschung",
+      "Academic Papers": "Wissenschaftliche Arbeiten",
+      "Policy & Op-Eds": "Politik & Kommentare",
+      Data: "Daten",
+      Teaching: "Lehre",
+      "Overview & Resources": "Überblick & Ressourcen",
+      EN: "DE"
+    }
+  }[lang];
+
+  document.querySelectorAll(".navbar-nav a.nav-link, .navbar-nav a.dropdown-item").forEach(el => {
+    const txt = el.textContent.trim();
+    if (langTargets[txt]) return; // Leave language switcher links untouched
+
+    if (el.href) {
+      try {
+        const linkPath = new URL(el.href).pathname;
+        let linkFile = linkPath.replace(/^\/(es|fr|de)(\/|$)/, "/").replace(/^\//, "");
+        if (!linkFile || linkFile.endsWith("/")) linkFile = "index.html";
+        if (translatedPages.includes(linkFile)) {
+          el.setAttribute("href", "/" + lang + "/" + linkFile);
+        }
+      } catch (e) {}
+    }
+
+    if (labels[txt]) {
+      el.textContent = labels[txt];
+    }
+  });
+});
+</script>

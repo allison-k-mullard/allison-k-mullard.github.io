@@ -1,0 +1,49 @@
+---
+pagetitle: "Investigación"
+description-meta: "Documentos de trabajo, investigaciones en curso y publicaciones de Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Documentos de trabajo</h2>
+  <span class="section-kicker">Investigación</span>
+</div>
+
+::: {.paper-entry}
+**Reaping What You Sow: Accommodating Agricultural Resistance to the Green New Deal**  
+<span class="paper-meta">Con <a href="https://www.politics.ox.ac.uk/person/humeyra-biricik" target="_blank">Humeyra Biricik</a> · *Borrador disponible previa solicitud* · Artículo 2 de la tesis doctoral</span>
+
+<details open class="abstract-toggle">
+  <summary>Resumen</summary>
+  <p>¿Cómo responden las instituciones cuando un tema de baja saliencia se convierte en un foco de tensión política? La literatura sobre acomodación señala que los partidos tradicionales ganan poco al adoptar las posiciones de actores desafiantes, pero no ha analizado si este mecanismo opera de forma distinta en instituciones no electas. Estudiamos la respuesta de la Comisión Europea ante las protestas agrícolas de 2024 contra el Pacto Verde Europeo. Combinando 41.791 fragmentos de discursos codificados mediante LLM de la Comisión, el Parlamento Europeo y actores políticos nacionales en diez Estados miembros con el registro legislativo, y empleando diseños bayesianos de punto de cambio, adelanto-rezago y diferencias entre ámbitos, hallamos que la Comisión retrocedió únicamente tras aumentar la saliencia y desplazarse los actores electos, limitó sus concesiones de 2024 a la agricultura, las justificó como receptividad hacia los agricultores y las acompañó de cambios legislativos manteniendo intacto el núcleo del programa. Sostenemos que la acomodación funciona para las instituciones no electas como un baluarte defensivo: sacrifican políticas acotadas para preservar su autoridad general.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Investigación en curso</h2>
+  <span class="section-kicker">En preparación</span>
+</div>
+
+::: {.paper-entry}
+**Tesis doctoral: *The Populism Trilemma: Institutional Survival in an Age of Outsider Politics***
+
+- **Biting the Hand that Feeds You: Drivers of Agrarian Noisy Politics** *(Artículo 1 de la tesis doctoral)*
+- **Salting the Earth: Institutional Capitulation, Extra-Parliamentary Pressure, and the Erosion of Liberal Democratic Norms** *(Artículo 3 de la tesis doctoral)*
+
+<div style="margin-top: 1.15rem; padding-top: 0.9rem; border-top: 1px solid #eef3fc;">
+**Proyectos adicionales**
+</div>
+
+- **Standing to Forgive: Moral Gatekeeping and the Limits of Public Censure** *(Proyecto independiente · Teoría Política y Ética)* — Explora cuestiones normativas sobre legitimidad moral, responsabilidad colectiva y autoridad pública fuera de mi agenda empírica principal.
+:::
+
+<div class="section-header-bar">
+  <h2>Talleres y congresos</h2>
+  <span class="section-kicker">Actividad académica</span>
+</div>
+
+::: {.paper-entry}
+- **2026:** *Europaeum Spring School*, Universidad de Oxford (participante seleccionada); *Oxford Spring School in Advanced Research Methods*, Universidad de Oxford.
+:::
+
+&nbsp;

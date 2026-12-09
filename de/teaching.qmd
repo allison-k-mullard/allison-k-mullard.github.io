@@ -1,0 +1,100 @@
+---
+pagetitle: "Lehre & Ressourcen"
+description-meta: "Lehrüberblick, Kurse, Kolloquium und Ressourcen für Studierende von Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Lehrkonzept</h2>
+  <span class="section-kicker">Lehre</span>
+</div>
+
+::: {.paper-entry}
+**Lehransatz und Schwerpunkte**  
+<span class="paper-meta">Vergleichende Politikwissenschaft · Politik der Europäischen Union · Empirisches Forschungsdesign</span>
+
+<details open class="abstract-toggle">
+  <summary>Lehrphilosophie</summary>
+  <p>Meine Lehre konzentriert sich auf vergleichende politische Institutionen, europäische Integration und empirisches Forschungsdesign. Studierende der Universität Oxford können unten einen Kurs auswählen — oder das Menü <strong>Lehre</strong> in der Navigationsleiste nutzen —, um auf Literaturlisten, Essayfragen und Seminarunterlagen (auf Englisch) zuzugreifen.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Lehrveranstaltungen & Kolloquium</h2>
+  <span class="section-kicker">Universität Oxford</span>
+</div>
+
+::: {.paper-entry}
+**Comparative Government 201**  
+<span class="paper-meta">Universität Oxford (DPIR) · *FHS Paper 201 · Studienjahr 2026–27* · Tutorin</span>
+
+<div class="paper-links">
+  <a href="../teaching-comp-gov.qmd"><i class="bi bi-arrow-right-circle"></i> Kursseite & Materialien (EN)</a>
+  <a href="https://unioxfordnexus-my.sharepoint.com/:b:/g/personal/lina4910_ox_ac_uk/IQA6-ImFcsb_SZesiw8Xt3HwAXEvrdde2EXuSQMssdgzHYo?e=OaTxdZ" target="_blank"><i class="bi bi-file-earmark-pdf"></i> DPIR-Literaturliste (PDF)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Kursbeschreibung</summary>
+  <p>Einführung in die systematische, empirische Analyse nationaler Politik im Länder- und Zeitvergleich: Staatsbildung, Kolonialismus, Demokratisierung und Autoritarismus, institutionelles Design (Parteien, Wahlsysteme, Exekutiven, Parlamente, Föderalismus, Gerichte und Verfassungen) sowie politische Dynamiken.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**EU Politics**  
+<span class="paper-meta">Universität Oxford (DPIR) · *Lehrplan in Vorbereitung* · Tutorin</span>
+
+<div class="paper-links">
+  <a href="../teaching-eu-politics.qmd"><i class="bi bi-arrow-right-circle"></i> Kursseite (EN)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Kursbeschreibung</summary>
+  <p>Untersucht die Geschichte, institutionelle Architektur und Entscheidungsprozesse der Europäischen Union, einschließlich Integrationstheorien, Gesetzgebungsverhandlungen sowie Wirtschafts- und Umweltgovernance.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**Politics Research Colloquium**  
+<span class="paper-meta">Universität Oxford · *Trimesterweise (Michaelmas, Hilary & Trinity)* · Organisatorin</span>
+
+<div class="paper-links">
+  <a href="../teaching-template.qmd"><i class="bi bi-arrow-right-circle"></i> Programm & Vortragende (EN)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Überblick über die Reihe</summary>
+  <p>Trimesterweise stattfindende Vortrags- und Workshopreihe, die Doktorandinnen und Doktoranden sowie Gastwissenschaftlerinnen und Gastwissenschaftler zur Diskussion laufender Arbeiten in vergleichender Politikwissenschaft, politischer Ökonomie und Institutionenanalyse zusammenbringt.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Ressourcen für Studierende</h2>
+  <span class="section-kicker">Sprechstunden & Leitfäden</span>
+</div>
+
+::: {.paper-entry}
+**Tutorien & Sprechstunden**  
+<span class="paper-meta">Aktuelle Studierende der Universität Oxford · *Vorlesungszeit*</span>
+
+<div class="paper-links">
+  <a href="mailto:allison.carpenter@politics.ox.ac.uk"><i class="bi bi-envelope"></i> E-Mail senden</a>
+  <a href="https://calendly.com/allisonkmullard" target="_blank"><i class="bi bi-calendar-check"></i> Sprechstunde buchen</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Hinweise</summary>
+  <p>Meine Sprechstunden richten sich ausschließlich an aktuelle Studierende. Für sonstige akademische oder berufliche Anfragen wenden Sie sich bitte per E-Mail an meine Oxforder Dienstadresse.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**Empfehlungsschreiben**  
+<span class="paper-meta">Masterprogramme, Promotionen, Stipendien & Praktika</span>
+
+<details open class="abstract-toggle">
+  <summary>Anfrage eines Empfehlungsschreibens</summary>
+  <p>Gerne stelle ich Empfehlungsschreiben für Studierende aus, die ich in Tutorien unterrichtet habe. Bitte kontaktieren Sie mich mindestens <strong>3 Wochen vor Ihrer ersten Frist</strong> und fügen Sie folgende Unterlagen bei: (1) Ihren aktuellen Lebenslauf, (2) eine Leistungsübersicht, (3) ein kurzes Motivationsschreiben oder eine Übersicht der Programme mit Fristen sowie (4) eine Kopie eines Essays aus meinen Tutorien.</p>
+</details>
+:::
+
+&nbsp;

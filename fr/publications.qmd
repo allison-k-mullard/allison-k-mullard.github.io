@@ -1,0 +1,49 @@
+---
+pagetitle: "Recherche"
+description-meta: "Documents de travail, recherches en cours et publications d’Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Documents de travail</h2>
+  <span class="section-kicker">Recherche</span>
+</div>
+
+::: {.paper-entry}
+**Reaping What You Sow: Accommodating Agricultural Resistance to the Green New Deal**  
+<span class="paper-meta">Avec <a href="https://ox.ac.uk" target="_blank">Humeyra Biricik</a> · *Manuscrit disponible sur demande* · Article 2 de la thèse de doctorat</span>
+
+<details open class="abstract-toggle">
+  <summary>Résumé</summary>
+  <p>Comment les institutions réagissent-elles lorsqu’un enjeu de faible saillance devient un point de cristallisation politique ? Les travaux sur l’accommodation montrent que les partis traditionnels tirent peu de bénéfices électoraux de l’adoption des positions de leurs concurrents, mais n’ont guère examiné si cette logique s’applique différemment aux institutions non élues. Nous étudions la réponse de la Commission européenne face aux manifestations agricoles de 2024 contre le Pacte vert pour l’Europe. En croisant 41 791 extraits de discours codés par LLM issus de la Commission, du Parlement européen et d’acteurs politiques nationaux dans dix États membres avec les archives législatives, et en mobilisant des modèles bayésiens de points de rupture, de décalage temporel et de doubles différences entre domaines, nous montrons que la Commission n’a reculé qu’après la hausse de la saillance et le repositionnement des acteurs élus, a cantonné ses concessions de 2024 à l’agriculture, les a justifiées par l’écoute du monde agricole et les a traduites sur le plan législatif tout en préservant l’architecture centrale du programme. Nous soutenons que l’accommodation constitue un rempart défensif pour les institutions non élues : elles cèdent sur des politiques ciblées afin de sauvegarder leur autorité d’ensemble.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Travaux en cours</h2>
+  <span class="section-kicker">En préparation</span>
+</div>
+
+::: {.paper-entry}
+**Thèse de doctorat : *The Populism Trilemma: Institutional Survival in an Age of Outsider Politics***
+
+- **Biting the Hand that Feeds You: Drivers of Agrarian Noisy Politics** *(Article 1 de la thèse de doctorat)*
+- **Salting the Earth: Institutional Capitulation, Extra-Parliamentary Pressure, and the Erosion of Liberal Democratic Norms** *(Article 3 de la thèse de doctorat)*
+
+<div style="margin-top: 1.15rem; padding-top: 0.9rem; border-top: 1px solid #eef3fc;">
+**Projets complémentaires**
+</div>
+
+- **Standing to Forgive: Moral Gatekeeping and the Limits of Public Censure** *(Projet indépendant · Théorie politique et éthique)* — Examine les questions normatives liées à la légitimité morale, à la responsabilité collective et à l’autorité publique en marge de mon programme empirique principal.
+:::
+
+<div class="section-header-bar">
+  <h2>Ateliers et colloques</h2>
+  <span class="section-kicker">Activités scientifiques</span>
+</div>
+
+::: {.paper-entry}
+- **2026 :** *Europaeum Spring School*, Université d’Oxford (participante sélectionnée) ; *Oxford Spring School in Advanced Research Methods*, Université d’Oxford.
+:::
+
+&nbsp;

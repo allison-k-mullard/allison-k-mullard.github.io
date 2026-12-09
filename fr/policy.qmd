@@ -1,0 +1,83 @@
+---
+pagetitle: "Politique et Tribunes"
+description-meta: "Notes d’analyse, commentaires et publications grand public d’Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Affiliations et profils de recherche appliquée</h2>
+  <span class="section-kicker">Politiques publiques</span>
+</div>
+
+::: {.paper-entry}
+**Programme Young Global Professionals — Centre Europe**  
+<span class="paper-meta">Atlantic Council · *Promotion Été 2022*</span>
+
+<div class="paper-links">
+  <a href="https://www.atlanticcouncil.org/content-series/meet-our-ygps/summer-2022-young-global-professionals/" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Profil Atlantic Council</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Présentation</summary>
+  <p>Ancienne participante au programme Young Global Professionals au sein du Centre Europe de l’Atlantic Council (été 2022), contribuant aux recherches sur les relations transatlantiques, à l’organisation d’événements et à l’analyse des affaires européennes.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Tribunes et commentaires</h2>
+  <span class="section-kicker">Publications</span>
+</div>
+
+::: {.paper-entry}
+**Getting Russia Right: Dispelling Myths from 'Putin the Mastermind' to 'Hybrid War'**  
+<span class="paper-meta">*Euroskop.cz (Tvoříme Evropu)* · 5 août 2019</span>
+
+<div class="paper-links">
+  <a href="https://tvorimevropu.cz/jak-spravne-chapat-rusko-reportaz-z-prednasky-m-galeottiho/" target="_blank"><i class="bi bi-newspaper"></i> Lire l’article (en tchèque)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Résumé</summary>
+  <p>Compte rendu de la conférence de Mark Galeotti à Prague sur les erreurs d’interprétation des décideurs et observateurs occidentaux face à Vladimir Poutine et à la politique étrangère russe, déconstruisant les idées reçues sur le fonctionnement du Kremlin et la guerre hybride.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**Chantal Mouffe: Which Path for Democracy in a Post-Political Age?**  
+<span class="paper-meta">*Euroskop.cz (Tvoříme Evropu)* · 2 août 2019</span>
+
+<div class="paper-links">
+  <a href="https://tvorimevropu.cz/kam-ma-smerovat-demokracie-v-postpolitickem-veku/"  target="_blank"><i class="bi bi-newspaper"></i> Lire l’article (en tchèque)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Résumé</summary>
+  <p>Analyse les ressorts de la montée des mouvements populistes de droite et les difficultés des partis sociaux-démocrates traditionnels à y répondre, à partir de la conférence de Chantal Mouffe à Prague sur le pluralisme agonistique et le populisme de gauche.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**China and the EU: From Strategic Partner to Systemic Rival**  
+<span class="paper-meta">*Euroskop.cz (Tvoříme Evropu)* · 18 juillet 2019</span>
+
+<div class="paper-links">
+  <a href="https://tvorimevropu.cz/cina-a-eu-od-strategickeho-partnera-k-systemovemu-souperi/" target="_blank"><i class="bi bi-newspaper"></i> Lire l’article (en tchèque)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Résumé</summary>
+  <p>Synthétise les analyses de spécialistes de la Chine et de l’Union européenne sur l’évolution des relations sino-européennes au XXIe siècle, mettant en balance l’interdépendance économique et la rivalité stratégique en Europe centrale et orientale.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**The Future of Europe: Hayek or Keynes?**  
+<span class="paper-meta">*Euroskop.cz* · 16 juin 2019</span>
+
+<details open class="abstract-toggle">
+  <summary>Résumé</summary>
+  <p>Examine les paradigmes économiques concurrents pour la gouvernance européenne, opposant le libéralisme de marché hayékien et l’interventionnisme keynésien autour de la stabilité financière, du risque systémique et de l’éthique sociale.</p>
+</details>
+:::
+
+&nbsp;

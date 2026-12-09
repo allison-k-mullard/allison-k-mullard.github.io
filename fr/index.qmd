@@ -1,0 +1,43 @@
+---
+title: 'Allison K. Mullard<span style="display: block; font-size: 0.42em; font-weight: 400; opacity: 0.85; margin-top: 0.15em; margin-bottom: 0.35em; letter-spacing: 0.02em;">(née Carpenter)</span>'
+subtitle: 'Doctorante (DPhil) en Science Politique<br><span class="profile-affiliation">Département de Politique et Relations Internationales<br>Université d’Oxford</span><span class="profile-email"><a href="mailto:allison.carpenter@politics.ox.ac.uk">allison.carpenter@politics.ox.ac.uk</a></span>'
+description-meta: "Profil académique et ressources pédagogiques d’Allison K. Mullard"
+image: "../files/images/carpenter-profile-2025.PNG"
+page-navigation: false
+toc: false
+page-layout: full
+
+about:
+  id: hero-heading
+  template: trestles
+  image-width: 11em
+  image-shape: round
+  links:
+    - icon: bank
+      text: Profil à Oxford
+      href: https://www.politics.ox.ac.uk/person/allison-k-carpenter
+      target: _blank
+---
+
+:::{#hero-heading}
+
+**Je suis doctorante (DPhil) en science politique**, rattachée au Linacre College de l’Université d’Oxford. Mes recherches doctorales portent sur l’identification des mécanismes de survie mobilisés par les institutions démocratiques pour résister à la capture illibérale et autoritaire.
+
+Mon projet actuel examine le cas de l’Union européenne. À travers une approche de méthodes mixtes, j’analyse les réponses institutionnelles de l’UE face aux contestations du Pacte vert pour l’Europe, en particulier autour de la Politique agricole commune et des mobilisations agricoles de 2024.
+
+Avant de rejoindre Oxford, j’ai obtenu un Master en sciences sociales à l’Université Humboldt de Berlin, un Master en science politique à l’Université de Caroline du Nord à Chapel Hill ainsi qu’un double diplôme de premier cycle en politique européenne et en gestion des entreprises à UNC Chapel Hill et à la Kenan-Flagler Business School.
+
+## Axes de recherche
+
+- Politique européenne et de l’Union européenne
+- Économie politique comparée
+- Transitions démocratiques durables
+
+## Formation universitaire
+
+- **Doctorante (DPhil) en Science Politique**, Université d’Oxford *(En cours)*
+- **Master en Sciences Sociales**, Université Humboldt de Berlin *(2025)*
+- **Master en Science Politique**, Université de Caroline du Nord à Chapel Hill *(2024)*
+- **Licence en Politique Européenne**, Université de Caroline du Nord à Chapel Hill *(2022)*
+- **Licence en Administration des Affaires**, Kenan-Flagler Business School *(2022)*
+:::

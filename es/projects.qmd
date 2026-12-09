@@ -1,0 +1,22 @@
+---
+pagetitle: "Datos"
+description-meta: "Bases de datos, materiales de replicación y código de Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Bases de datos originales</h2>
+  <span class="section-kicker">Datos</span>
+</div>
+
+::: {.paper-entry}
+**European Green Deal & Agricultural Backlash Corpus (2019–2024)**  
+<span class="paper-meta">Con <a href="https://ox.ac.uk" target="_blank">Humeyra Biricik</a> · *Instituciones de la UE y 10 Estados miembros* · *En preparación (publicación abierta tras la salida del artículo)*</span>
+
+<details open class="abstract-toggle">
+  <summary>Descripción</summary>
+  <p>Conjunto de datos textuales y legislativos multiinstitucionales sobre las respuestas políticas europeas y nacionales al Pacto Verde Europeo y las protestas agrícolas de 2024. Combina 41.791 fragmentos de discursos codificados mediante LLM de la Comisión Europea, el Parlamento Europeo y representantes políticos nacionales en diez Estados miembros junto con el registro legislativo de la UE. Acompaña al estudio <em>Reaping What You Sow: Accommodating Agricultural Resistance to the Green New Deal</em>. Los archivos estandarizados de replicación, el libro de códigos y el repositorio público estarán disponibles tras su publicación.</p>
+</details>
+:::
+
+&nbsp;

@@ -1,0 +1,100 @@
+---
+pagetitle: "Enseignement et Ressources"
+description-meta: "Présentation des enseignements, cours, colloque et ressources étudiantes d’Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Approche pédagogique</h2>
+  <span class="section-kicker">Enseignement</span>
+</div>
+
+::: {.paper-entry}
+**Approche et domaines d’enseignement**  
+<span class="paper-meta">Politique comparée · Politique de l’Union européenne · Méthodes de recherche empirique</span>
+
+<details open class="abstract-toggle">
+  <summary>Philosophie d’enseignement</summary>
+  <p>Mes enseignements portent sur les institutions politiques comparées, l’intégration européenne et les méthodes de recherche empirique. Les étudiants d’Oxford peuvent sélectionner un cours ci-dessous — ou utiliser le menu <strong>Enseignement</strong> dans la barre de navigation — pour accéder aux bibliographies, sujets de dissertation et supports de séminaire (en anglais).</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Cours et séminaires</h2>
+  <span class="section-kicker">Université d’Oxford</span>
+</div>
+
+::: {.paper-entry}
+**Comparative Government 201**  
+<span class="paper-meta">Université d’Oxford (DPIR) · *FHS Paper 201 · Année 2026–27* · Tutrice</span>
+
+<div class="paper-links">
+  <a href="../teaching-comp-gov.qmd"><i class="bi bi-arrow-right-circle"></i> Page du cours et supports (EN)</a>
+  <a href="https://unioxfordnexus-my.sharepoint.com/:b:/g/personal/lina4910_ox_ac_uk/IQA6-ImFcsb_SZesiw8Xt3HwAXEvrdde2EXuSQMssdgzHYo?e=OaTxdZ" target="_blank"><i class="bi bi-file-earmark-pdf"></i> Bibliographie DPIR (PDF)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Présentation du cours</summary>
+  <p>Introduction à l’analyse systématique et empirique de la politique intérieure entre pays et dans le temps : formation de l’État, colonialisme, démocratisation et autoritarisme, architecture institutionnelle (partis, systèmes électoraux, exécutifs, parlements, fédéralisme, justice et constitutions) et dynamiques politiques.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**EU Politics**  
+<span class="paper-meta">Université d’Oxford (DPIR) · *Programme à venir* · Tutrice</span>
+
+<div class="paper-links">
+  <a href="../teaching-eu-politics.qmd"><i class="bi bi-arrow-right-circle"></i> Page du cours (EN)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Présentation du cours</summary>
+  <p>Examine l’histoire, l’architecture institutionnelle et les dynamiques décisionnelles de l’Union européenne, incluant les théories de l’intégration, la négociation législative et la gouvernance économique et environnementale.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**Politics Research Colloquium**  
+<span class="paper-meta">Université d’Oxford · *Trimestriel (Michaelmas, Hilary et Trinity)* · Organisatrice</span>
+
+<div class="paper-links">
+  <a href="../teaching-template.qmd"><i class="bi bi-arrow-right-circle"></i> Programme et intervenants (EN)</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Présentation du séminaire</summary>
+  <p>Séminaire trimestriel réunissant doctorants et chercheurs invités autour de travaux en cours en politique comparée, économie politique et analyse institutionnelle.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Ressources étudiantes</h2>
+  <span class="section-kicker">Permanences et guides</span>
+</div>
+
+::: {.paper-entry}
+**Tutorats et heures de permanence**  
+<span class="paper-meta">Étudiants actuels d’Oxford · *Période universitaire*</span>
+
+<div class="paper-links">
+  <a href="mailto:allison.carpenter@politics.ox.ac.uk"><i class="bi bi-envelope"></i> M’écrire</a>
+  <a href="https://calendly.com/allisonkmullard" target="_blank"><i class="bi bi-calendar-check"></i> Réserver un créneau</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Modalités</summary>
+  <p>Les heures de permanence sont réservées aux étudiants actuellement inscrits. Pour toute autre demande académique ou professionnelle, merci de me contacter directement à mon adresse électronique d’Oxford.</p>
+</details>
+:::
+
+::: {.paper-entry}
+**Lettres de recommandation**  
+<span class="paper-meta">Masters, doctorats, bourses et stages</span>
+
+<details open class="abstract-toggle">
+  <summary>Comment demander une lettre</summary>
+  <p>Je rédige volontiers des lettres de recommandation pour les étudiants que j’ai suivis en tutorat. Merci de me contacter au moins <strong>3 semaines avant votre première échéance</strong> en joignant : (1) votre CV à jour, (2) vos relevés de notes, (3) un bref projet d’études ou la liste des programmes avec leurs dates limites, et (4) un essai rédigé dans le cadre de mes tutorats.</p>
+</details>
+:::
+
+&nbsp;

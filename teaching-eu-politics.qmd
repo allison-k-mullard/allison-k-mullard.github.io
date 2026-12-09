@@ -1,0 +1,29 @@
+---
+pagetitle: "EU Politics"
+description-meta: "European Union Politics course overview and forthcoming tutorial resources by Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>European Union Politics</h2>
+  <span class="section-kicker">University of Oxford · DPIR</span>
+</div>
+
+::: {.paper-entry}
+**Course Overview & Materials**  
+<span class="paper-meta">Department of Politics and International Relations · *Syllabus & Reading List Forthcoming* · Tutor: Allison K. Mullard</span>
+
+<div class="paper-links">
+  <a href="mailto:allison.carpenter@politics.ox.ac.uk"><i class="bi bi-envelope"></i> Contact Tutor</a>
+  <a href="https://login.canvas.ox.ac.uk/" target="_blank"><i class="bi bi-mortarboard"></i> Oxford Canvas</a>
+  <a href="https://solo.bodleian.ox.ac.uk/discovery/search?vid=44OXF_INST:SOLO" target="_blank"><i class="bi bi-book"></i> SOLO Library Search</a>
+</div>
+
+<details open class="abstract-toggle">
+  <summary>Course Scope</summary>
+  <p>Examines the historical evolution, institutional architecture, and policymaking dynamics of the European Union—including theories of European integration, legislative bargaining across the Commission, Council, and Parliament, economic and environmental governance, and contemporary institutional challenges.</p>
+  <p><strong>Tutorial Materials:</strong> Essay prompts, essential reading lists, and tutorial handouts will be posted here prior to the start of term.</p>
+</details>
+:::
+
+&nbsp;

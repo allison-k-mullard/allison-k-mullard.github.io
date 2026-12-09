@@ -1,35 +1,22 @@
 ---
-title: "Projects"
-subtitle: "Funded projects"
-page-layout: full
-listing: 
-- id: projects
-  sort: "started desc"
-  type: table
-  fields: [image, title, author, subtitle, description, funding, started, ended]
-  grid-item-align: left
-  grid-columns: 3
-  image-height: 30px
-  field-display-names: 
-      title: "Title"
-      author: "Team"
-      subtitle: "Funder"
-      started: "Start"
-      ended: "End"
-      funding: "Funding"
-#  categories: true
-#  sort-ui: true
-#  filter-ui: true
-  contents: 
-#    - projects/ 
-    - projects.yml 
+pagetitle: "Data"
+description-meta: "Datasets, replication materials, and code by Allison K. Mullard"
+toc: false
 ---
 
+<div class="section-header-bar">
+  <h2>Original Datasets</h2>
+  <span class="section-kicker">Data</span>
+</div>
 
-:::{#projects}
+::: {.paper-entry}
+**European Green Deal & Agricultural Backlash Corpus (2019–2024)**  
+<span class="paper-meta">With <a href="https://ox.ac.uk" target="_blank">Humeyra Biricik</a> · *EU Institutions & 10 Member States* · *In preparation (Public release forthcoming upon publication)*</span>
+
+<details open class="abstract-toggle">
+  <summary>Description</summary>
+  <p>An original multi-institutional text and legislative dataset covering EU and national political responses to the European Green Deal and the 2024 farmer protests. Combines 41,791 LLM-coded speech passages from the European Commission, the European Parliament, and national politicians across ten EU member states with the accompanying EU legislative record. Accompanies <em>Reaping What You Sow: Accommodating Agricultural Resistance to the Green New Deal</em>. Standardized replication files, codebook, and public data archive will be posted upon publication.</p>
+</details>
 :::
 
-
-<!--Include social share buttons-->
-
-{{< include /files/includes/_socialshare.qmd >}}
+&nbsp;

@@ -1,0 +1,423 @@
+---
+pagetitle: "Comparative Government 201"
+description-meta: "Oxford DPIR Paper 201 tutorial resources, essay questions, and reading guidance by Allison K. Mullard"
+toc: false
+---
+
+<div class="section-header-bar">
+  <h2>Comparative Government 201</h2>
+  <span class="section-kicker">University of Oxford · DPIR</span>
+</div>
+
+::: {.paper-entry}
+**Course Overview & Tutorial Logistics**  
+<span class="paper-meta">FHS Paper 201 · *AY 2026–27* · Tutor: Allison K. Mullard (Linacre College)</span>
+
+::: {.paper-links}
+[<i class="bi bi-file-earmark-pdf"></i> Full DPIR Reading List (PDF)](https://unioxfordnexus-my.sharepoint.com/:b:/g/personal/lina4910_ox_ac_uk/IQA6-ImFcsb_SZesiw8Xt3HwAXEvrdde2EXuSQMssdgzHYo?e=OaTxdZ){target="_blank"}
+[<i class="bi bi-mortarboard"></i> Oxford Canvas](https://login.canvas.ox.ac.uk/){target="_blank"}
+[<i class="bi bi-book"></i> SOLO Library Search](https://solo.bodleian.ox.ac.uk/discovery/search?vid=44OXF_INST:SOLO){target="_blank"}
+:::
+
+<details open class="abstract-toggle">
+  <summary>Course Scope & Lecture Schedule</summary>
+  <p>Paper 201 introduces the systematic, empirical analysis of domestic politics across countries and over time—moving from macro-foundations (state formation, colonialism, democratization, and authoritarianism) to institutional design (parties, electoral systems, executives, legislatures, federalism, judiciaries, and constitutions) and political dynamics (interest groups, clientelism, and democratic outcomes).</p>
+  <p><strong>Departmental Lectures:</strong> Mondays at 12:00 noon, Examination Schools (Michaelmas & Hilary Terms). Tutorials cover <strong>8 core topics</strong> selected from the 15-topic FHS syllabus; exact tutorial pairings and essay deadlines are confirmed at the start of term.</p>
+</details>
+:::
+
+<div class="section-header-bar">
+  <h2>Syllabus Topics</h2>
+  <span class="section-kicker">Click Any Topic to Expand</span>
+</div>
+
+<details class="paper-entry">
+  <summary class="topic-summary">1. Theory & Empirics of the Comparative Method</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Methodological Foundations · <em>Comparative Research Design & Causal Inference</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>"Only small-N studies can be detailed enough to attain real understanding of complex political systems." Discuss.</li>
+      <li>"Since we cannot simulate experimental designs when we study the institutional features of countries, the science of comparative politics is practically impossible." Discuss.</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Clark, Golder & Golder (2013) <em>Principles of Comparative Politics</em>, Ch. 2.</li>
+      <li>King, Keohane & Verba (1994) <em>Designing Social Inquiry</em>, Chs. 1–3.</li>
+      <li>Brady & Collier (2004) <em>Rethinking Social Inquiry</em>, Ch. 1.</li>
+      <li>Laitin (2002) "Comparative Politics: The State of the Subdiscipline," in <em>Political Science: The State of the Discipline</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">2. State Formation & State Building</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Macro-Foundations · <em>Origins of the Modern State & State Capacity</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>What explains heterogeneity in the form and timing of the creation of early state institutions?</li>
+      <li>Is violence a necessary condition to create enduring states?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Spruyt (2007) "War, Trade and State Formation," in <em>The Oxford Handbook of Comparative Politics</em>.</li>
+      <li>Tilly (1985) "War Making and State Making as Organized Crime," in <em>Bringing the State Back In</em>, Ch. 5.</li>
+      <li>Centeno (1997) "Blood and Debt: War and Taxation in Nineteenth-Century Latin America," <em>American Journal of Sociology</em>.</li>
+      <li>Spruyt (2002) "The Origins, Development, and Possible Decline of the Modern State," <em>Annual Review of Political Science</em>.</li>
+      <li>Olson (1997) "Dictatorship, Democracy, and Development," <em>American Political Science Review</em>.</li>
+      <li>Bates (2008) "State Failure," <em>Annual Review of Political Science</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">3. Colonialism</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Historical Legacies · <em>Colonial Rule, Institutions, & Long-Run Development</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>What effects did colonial occupation have on the trajectory of democracy in colonised countries?</li>
+      <li>How did different colonial institutions affect economic and political outcomes in former colonies?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Acemoglu, Johnson & Robinson (2001) "The Colonial Origins of Comparative Development," <em>American Economic Review</em> (and 2002, <em>QJE</em>).</li>
+      <li>Herbst (2000) <em>States and Power in Africa</em>, Ch. 3.</li>
+      <li>Iyer & Banerjee (2005) "History, Institutions, and Economic Performance," <em>American Economic Review</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">4. Democratization</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Regime Transitions · <em>Structural, Elite, Cultural, & International Explanations</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>Do "elite-driven" factors matter most for democratization?</li>
+      <li>Can international actors affect democratization in a country?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Clark, Golder & Golder (2013) <em>Principles of Comparative Politics</em>, Chs. 6–8.</li>
+      <li>Geddes (2009) "What Causes Democratization?" in <em>The Oxford Handbook of Comparative Politics</em>, Ch. 14.</li>
+      <li>Ansell & Samuels (2014) "Economic Development and Democracy," <em>Annual Review of Political Science</em>.</li>
+      <li>Przeworski (1991) <em>Democracy and the Market</em>, Chs. 1–2.</li>
+      <li>Muller & Seligson (1994) "Civic Culture and Democracy," <em>American Political Science Review</em>.</li>
+      <li>Fish (2002) "Islam and Authoritarianism," <em>World Politics</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">5. Autocracies & Hybrid Regimes</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Non-Democratic Politics · <em>Co-optation, Repression, & Authoritarian Institutions</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>"Rather than a wave of slower pace of democratization, hybrid regimes represent a new equilibrium." Discuss.</li>
+      <li>Which features of hybrid regimes most hinder further democratization?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Howard & Roessler (2006) "Liberalizing Electoral Outcomes in Competitive Authoritarian Regimes," <em>American Journal of Political Science</em>.</li>
+      <li>Boix & Svolik (2013) "The Foundations of Limited Authoritarian Government," <em>Journal of Politics</em>.</li>
+      <li>Frantz & Kendall-Taylor (2014) "A Dictator's Toolkit," <em>Journal of Peace Research</em>.</li>
+      <li>Ross (2015) "What Have We Learned about the Resource Curse?" <em>Annual Review of Political Science</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">6. Political Parties & Party Systems</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Political Representation · <em>Cleavages, Party Organization, & Issue Competition</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>How can recent trends in party system change best be explained?</li>
+      <li>Are contemporary patterns of political competition still grounded in social cleavages?</li>
+      <li>What are the consequences of declining rates of party membership in many advanced democracies?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Clark, Golder & Golder (2013) <em>Principles of Comparative Politics</em>, Ch. 13.</li>
+      <li>Boix (2007) "The Emergence of Parties and Party Systems," in <em>The Oxford Handbook of Comparative Politics</em>.</li>
+      <li>Mair & Mudde (1998) "The Party Family and Its Study," <em>Annual Review of Political Science</em>.</li>
+      <li>Sartori (1976) <em>Parties and Party Systems</em>, Chs. 1, 2, 6.</li>
+      <li>Katz & Mair (1995) "Changing Models of Party Organization and Party Democracy," <em>Party Politics</em>.</li>
+      <li>Downs (1957) <em>An Economic Theory of Democracy</em>, Chs. 7–8.</li>
+      <li>Green-Pedersen (2007) "The Growing Importance of Issue Competition," <em>Political Studies</em>.</li>
+      <li>De Vries & Hobolt (2020) <em>Political Entrepreneurs</em>, Chs. 1–2.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">7. Electoral Systems</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Institutional Design · <em>Origins, Reform, & Consequences for Parties and Representation</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>Has the classification of electoral systems in "majority" and "proportional" been made obsolete by the diffusion of "mixed" electoral systems?</li>
+      <li>What impact does the electoral system have on the shape and operation of the party system?</li>
+      <li>What are the determinants of electoral reform?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Clark, Golder & Golder (2013) <em>Principles of Comparative Politics</em>, Ch. 12.</li>
+      <li>Lijphart (1999) <em>Patterns of Democracy</em>, Ch. 8.</li>
+      <li>Shugart & Wattenberg, eds. (2001) <em>Mixed-Member Electoral Systems</em>.</li>
+      <li>Colomer (2005) "It's Parties That Choose Electoral Systems," <em>Political Studies</em>.</li>
+      <li>Boix (1999) "Setting the Rules of the Game," <em>American Political Science Review</em>.</li>
+      <li>Cusack, Iversen & Soskice (2010) "Coevolution of Capitalism and Political Representation," <em>American Political Science Review</em>.</li>
+      <li>Shugart & Taagepera (2017) <em>Votes from Seats</em>, Chs. 1–9 (esp. Ch. 7).</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">8. Executives</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Institutional Design · <em>Parliamentarism, Presidentialism, & Executive Leadership</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>How and why does the relationship between an executive's formal authority and its actual power vary within and between states?</li>
+      <li>Assess the importance of the trend towards strengthened executive leadership in modern democracies.</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Strøm, Müller & Bergman (2003) <em>Delegation and Accountability in Parliamentary Democracies</em>.</li>
+      <li>Tsebelis (2002) <em>Veto Players</em>, Introduction & Ch. 3.</li>
+      <li>Linz (1990) "The Perils of Presidentialism," <em>Journal of Democracy</em>.</li>
+      <li>Cheibub (2007) <em>Presidentialism, Parliamentarism, and Democracy</em>.</li>
+      <li>Eaton (2000) "Parliamentarism versus Presidentialism in the Policy Arena," <em>Comparative Politics</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">9. Legislatures</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Institutional Design · <em>Legislative Organization, Agenda Control, & Executive–Legislative Relations</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>What explains variation in the institutional design of modern legislatures?</li>
+      <li>Describe the differences in the legislature's role in presidential and parliamentary systems and analyse the consequences for government policy.</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Laver (2006) "Legislatures and Parliaments in Comparative Context," in <em>The Oxford Handbook of Political Economy</em>, Ch. 7.</li>
+      <li>Carroll, Cox & Pachon (2006) "How Parties Create Electoral Democracy, Part 2," <em>Legislative Studies Quarterly</em>.</li>
+      <li>Cox (2006) "The Organization of Democratic Legislatures," in <em>The Oxford Handbook of Political Economy</em>.</li>
+      <li>Bowler, Farrell & Katz (1999) <em>Party Discipline and Parliamentary Government</em>, Chs. 1–2.</li>
+      <li>Carey (2007) "Competing Principals, Political Institutions, and Party Unity in Legislative Voting," <em>American Journal of Political Science</em>.</li>
+      <li>Carey (2009) <em>Legislative Voting and Accountability</em>, Chs. 1, 5, 6.</li>
+      <li>Kam (2009) <em>Party Discipline and Parliamentary Politics</em>, Chs. 1, 2, 10.</li>
+      <li>Sieberer (2006) "Party Unity in Parliamentary Democracies," <em>Journal of Legislative Studies</em>.</li>
+      <li>Tavits (2009) "The Making of Mavericks," <em>Comparative Political Studies</em>.</li>
+      <li>Cox & Morgenstern (2001) "Latin America's Reactive Assemblies and Proactive Presidents," <em>Comparative Politics</em>.</li>
+      <li>Shepsle & Bonchek (1997) <em>Analyzing Politics</em>, Chs. 12, 14.</li>
+      <li>Tsebelis (2002) <em>Veto Players</em>, Ch. 10.</li>
+      <li>Carrubba, Gabel & Hankla (2008) "Judicial Behavior under Political Constraints," <em>American Political Science Review</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">10. Federalism</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Multi-Level Governance · <em>Origins, Stability, & Consequences of Decentralization</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>What explains the adoption of federalist institutions?</li>
+      <li>What are the economic and political consequences of federalism and why?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Clark, Golder & Golder (2013) <em>Principles of Comparative Politics</em> (Federalism chapter).</li>
+      <li>Beramendi (2007) "Federalism," in <em>The Oxford Handbook of Comparative Politics</em>, Ch. 31.</li>
+      <li>Riker (1975) "Federalism," in <em>Handbook of Political Science</em>, Vol. 5.</li>
+      <li>Hooghe & Marks (2003) "Unraveling the Central State, But How? Types of Multi-Level Governance," <em>American Political Science Review</em>.</li>
+      <li>Bakke & Wibbels (2006) "Diversity, Disparity and Civil Conflict in Federal States," <em>World Politics</em>.</li>
+      <li>Bermeo (2002) "A New Look at Federalism: The Import of Institutions," <em>Journal of Democracy</em>.</li>
+      <li>Hale (2004) "Divided We Stand: Institutional Sources of Ethno-federal State Survival and Collapse," <em>World Politics</em>.</li>
+      <li>Wibbels (2000) "Federalism and the Politics of Macroeconomic Policy and Performance," <em>American Journal of Political Science</em>.</li>
+    </ul>
+  </div>
+</details>
+<details class="paper-entry">
+  <summary class="topic-summary">11. Judiciaries</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Constitutional Politics · <em>Judicialization, Constitutional Courts, & Separation of Powers</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>In what sense are judges merely unelected legislators?</li>
+      <li>Why have so many democratizing states adopted strong constitutional courts?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Clark, Golder & Golder (2013) <em>Principles of Comparative Politics</em>, pp. 634–648.</li>
+      <li>Ferejohn, Rosenbluth & Shipan (2007) "Comparative Judicial Politics," in <em>The Oxford Handbook of Comparative Politics</em>.</li>
+      <li>Shapiro & Stone Sweet (2002) <em>On Law, Politics, and Judicialization</em>, Chs. 1–3.</li>
+      <li>Stone Sweet (2000) <em>Governing with Judges: Constitutional Politics in Europe</em>.</li>
+      <li>Tsebelis (2002) <em>Veto Players</em>, Ch. 10.</li>
+      <li>Carrubba, Gabel & Hankla (2008) "Judicial Behavior under Political Constraints," <em>American Political Science Review</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">12. Interest Groups</summary>
+  <div class="topic-body">
+    <span class="paper-meta">State–Society Linkages · <em>Collective Action, Corporatism, Pluralism, & Policy Networks</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>Why has it proved difficult to formulate general comparative conclusions about interest groups?</li>
+      <li>To what extent does the literature on the "logic of collective action" explain the distribution of power within and between interests?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>McAdam, Tarrow & Tilly (2009) "Comparative Perspectives on Contentious Politics," in <em>Comparative Politics: Rationality, Culture, and Structure</em>, Ch. 10.</li>
+      <li>Beyers, Eising & Maloney (2008) "Researching Interest Group Politics in Europe and Elsewhere," <em>West European Politics</em>.</li>
+      <li>Olson (1971) <em>The Logic of Collective Action</em>.</li>
+      <li>Green & Shapiro (1994) <em>Pathologies of Rational Choice Theory</em>, Ch. 5.</li>
+      <li>Lijphart (1999) <em>Patterns of Democracy</em>, Ch. 9.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">13. Clientelism</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Non-Programmatic Politics · <em>Vote Buying, Brokers, & Distributive Linkages</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>Does clientelism benefit the poor?</li>
+      <li>Under what conditions is vote buying more likely to emerge?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Kitschelt (2000) "Linkages Between Citizens and Politicians in Democratic Politics," <em>Comparative Political Studies</em>.</li>
+      <li>Stokes (2007) "Political Clientelism," in <em>The Oxford Handbook of Comparative Politics</em>.</li>
+      <li>Muñoz (2014) "An Informational Theory of Campaign Clientelism: The Case of Peru," <em>Comparative Political Studies</em>.</li>
+      <li>Lehoucq (2003) "Electoral Fraud: Causes, Types, and Consequences," <em>Annual Review of Political Science</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">14. Democratic Outcomes</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Regime Performance · <em>Economic Growth, Human Development, Public Goods, & Redistribution</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>Do democracies outperform autocracies in terms of social equality, human development, and the delivery of welfare services?</li>
+      <li>Is economic growth higher under democracy?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Sen (2000) "The Importance of Democracy," in <em>Development as Freedom</em>, pp. 146–159.</li>
+      <li>Ansell & Samuels (2014) "Economic Development and Democracy," <em>Annual Review of Political Science</em>.</li>
+      <li>Ross (2006) "Is Democracy Good for the Poor?" <em>American Journal of Political Science</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="paper-entry">
+  <summary class="topic-summary">15. Constitutions</summary>
+  <div class="topic-body">
+    <span class="paper-meta">Constitutional Design · <em>Amendment Rules, Majoritarian vs. Consensus Models, & Institutional Stability</em></span>
+    <div class="paper-links">
+      <span class="link-pending" title="Handout posted in term"><i class="bi bi-file-earmark-text"></i> Tutorial Handout (Forthcoming)</span>
+      <span class="link-pending" title="Slides posted in term"><i class="bi bi-easel"></i> Tutorial Slides (Forthcoming)</span>
+    </div>
+    <p><strong>Essay Questions:</strong></p>
+    <ul>
+      <li>"Small constitutions are better than longer constitutions." Discuss.</li>
+      <li>Should constitutions be easily amendable?</li>
+    </ul>
+    <p><strong>Essential Readings (**):</strong></p>
+    <ul>
+      <li>Lerner (2010) "Constitution-Writing in Deeply Divided Societies: The Incrementalist Approach," <em>Nations and Nationalism</em>.</li>
+      <li>Lijphart (2012) <em>Patterns of Democracy</em>.</li>
+    </ul>
+  </div>
+</details>
+
+<div class="section-header-bar">
+  <h2>Tutorial Essay Guidelines</h2>
+  <span class="section-kicker">Student Checklist</span>
+</div>
+
+::: {.paper-entry}
+**Writing Comparative Government Essays**  
+<span class="paper-meta">Adapted from the DPIR Paper 201 Essay Guide</span>
+
+<details open class="abstract-toggle">
+  <summary>5-Point Pre-Submission Checklist</summary>
+  <p><strong>1. Answer the exact question in your introduction:</strong> State your central thesis clearly in the opening paragraph and include a brief 2-sentence structural roadmap.</p>
+  <p><strong>2. Define key terms concisely:</strong> Clarify ambiguous concepts up front without letting semantic debate replace substantive analysis.</p>
+  <p><strong>3. Balance your argument:</strong> Engage directly with counter-arguments and competing theoretical schools rather than summarizing readings sequentially.</p>
+  <p><strong>4. State your theoretical assumptions:</strong> Make clear whether you are drawing on rational choice, historical, or sociological institutionalist logic.</p>
+  <p><strong>5. Use systematic evidence rather than isolated anecdotes:</strong> Justify your case selection or empirical evidence and explain how it tests your claim.</p>
+</details>
+:::
+
+&nbsp;

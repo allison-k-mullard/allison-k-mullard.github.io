@@ -1,34 +1,49 @@
 ---
-title: "Publications"
-description-meta: "Information, pdfs, and social metrics of papers"
-#page-layout: full
-#back-to-top-navigation: true
-title-block-banner: false
-css: custom.css
+pagetitle: "Research"
+description-meta: "Working papers, work in progress, and research by Allison K. Mullard"
+toc: false
 ---
 
+<div class="section-header-bar">
+  <h2>Working Papers</h2>
+  <span class="section-kicker">Research</span>
+</div>
 
-<!--Include academic icons or buttons-->
-{{< include /files/includes/_academic.qmd >}}
+::: {.paper-entry}
+**Reaping What You Sow: Accommodating Agricultural Resistance to the Green New Deal**  
+<span class="paper-meta">With <a href="https://ox.ac.uk" target="_blank">Humeyra Biricik</a> · *Draft available upon request* · Paper 2 of DPhil Dissertation</span>
 
-Notes: \* corresponding author; <sup>GS</sup> graduate student advisee; <sup>VS</sup> visiting scholar; ![](https://drganghe.github.io/files/images/highly-cited-paper-badge.png "ESI Highly Cited Paper"){width=20 fig-alt="Highly cited paper"} ESI [Highly Cited Paper](https://webofscience.help.clarivate.com/en-us/Content/esi-highly-cited-papers.html) (top 1%); ![](https://drganghe.github.io/files/images/hot-paper-badge.png "ESI Hot Paper"){width=20 fig-alt="Hot paper"} ESI [Hot Paper](https://webofscience.help.clarivate.com/en-us/Content/esi-hot-papers.html) (top 0.1%) 
+<details open class="abstract-toggle">
+  <summary>Abstract</summary>
+  <p>How do institutions respond when a low-salience issue becomes a political lightning rod? Research on accommodation finds that mainstream parties gain little by adopting challengers' positions, but it has not asked whether accommodation works differently for non-elected institutions. We study the European Commission's response to the 2024 farmer protests against the European Green Deal. Combining 41,791 LLM-coded speech passages from the Commission, the European Parliament and national politicians in ten member states with the legislative record, and using Bayesian change-point, lead–lag and difference-in-domains designs, we find that the Commission retreated only after salience rose and elected actors moved, confined its 2024 concessions to agriculture, justified them as responsiveness to farmers, and followed them with legislative change while keeping the programme's core intact. We argue that accommodation, though rarely a winning electoral strategy, serves non-elected institutions as a defensive bulwark: they sacrifice narrow policies to preserve their broader authority.</p>
+</details>
+:::
 
-Total citations as of January 2025:
+<div class="section-header-bar">
+  <h2>Work in Progress</h2>
+  <span class="section-kicker">In Preparation</span>
+</div>
 
-- [Web of Science](https://www.webofscience.com): 100,000 (h-index = 100)   
-- [Google Scholar](https://scholar.google.com/citations?user=qc6CJjYAAAAJ&hl=en): 179,000 (h-index = 127, i10-index = 377) 
+::: {.paper-entry}
+**DPhil Dissertation: *The Populism Trilemma: Institutional Survival in an Age of Outsider Politics***
 
-## Selected Work
+- **Biting the Hand that Feeds You: Drivers of Agrarian Noisy Politics** *(Dissertation Paper 1)*
+- **Salting the Earth: Institutional Capitulation, Extra-Parliamentary Pressure, and the Erosion of Liberal Democratic Norms** *(Dissertation Paper 3)*
 
-Einstein, A., Podolsky, B., & Rosen, N. (1935). [Can quantum-mechanical description of physical reality be considered complete?](posts/paper-title/index.qmd). *Physical review*, 47(10), 777. \[[pdf](https://scholar.google.com/)\] \[[code and data](https://doi.org)\] ![](https://drganghe.github.io/files/images/highly-cited-paper-badge.png "ESI Highly Cited Paper"){width=20 fig-alt="Highly cited paper"} ![](https://drganghe.github.io/files/images/hot-paper-badge.png "ESI Hot Paper"){width=20 fig-alt="Hot paper"} <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRev.47.777" data-style="large_rectangle"></span> <div data-badge-popover="right" data-badge-type="1" data-doi="10.1103/PhysRev.47.777" data-hide-no-mentions="true" class="altmetric-embed"></div>     
+<div style="margin-top: 1.15rem; padding-top: 0.9rem; border-top: 1px solid #eef3fc;">
+**Additional Projects**
+</div>
 
+- **Standing to Forgive: Moral Gatekeeping and the Limits of Public Censure** *(Independent Project · Political Theory & Ethics)* — Explores normative questions of standing, collective blame, and moral authority outside my primary empirical agenda.
+:::
 
-<center><hr style="width:50%"></center>
+<div class="section-header-bar">
+  <h2>Workshops & Conferences</h2>
+  <span class="section-kicker">Academic Engagement</span>
+</div>
 
-Einstein, A. (1965). Concerning an heuristic point of view toward the emission and transformation of light. *American Journal of Physics*, 33(5), 367. [[pdf](https://icg.isy.liu.se/en/phd-courses/quantum_foundations/references/Einstein1905b.pdf)] <span class="__dimensions_badge_embed__" data-doi="10.1038/s41560-023-01304-w" data-style="large_rectangle"></span> <div data-badge-popover="right" data-badge-type="1" data-doi="10.1038/s41560-023-01304-w" data-hide-no-mentions="true" class="altmetric-embed"></div>
+::: {.paper-entry}
+- **2026:** *Europaeum Spring School*, University of Oxford (Selected Participant); *Oxford Spring School in Advanced Research Methods*, University of Oxford.
+:::
 
-
-
-<!--Include social share buttons-->
-
-{{< include /files/includes/_socialshare.qmd >}}
+&nbsp;

@@ -2,18 +2,15 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.7.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Dr.&nbsp;Gang He">
-<meta name="description" content="Quarto Academic Website Template adapted by Dr.&nbsp;Gang He">
+<meta name="author" content="Allison K. Mullard">
+<meta name="description" content="Teaching overview, courses, colloquium, and student advising resources by Allison K. Mullard">
 
-<title>Teaching – Quarto Academic</title>
+<title>Teaching &amp; Student Resources – Allison K. Mullard</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -41,12 +38,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-346337e101949f30c9d2a2307ffdd10b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-32d213d89357b635f89839d7333da943.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,39 +80,281 @@ gtag('js', new Date());
 gtag('config', '', { 'anonymize_ip': true});
 </script>
 
+
 <!-- 
+
 Load Academicons v1: https://jpswalsh.github.io/academicons/
+
 -->
+
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+
 
 <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
 
 
+
+
+
 <!---
+
 The following code are needed to show dimension citation and altmetrics.
+
 https://api.altmetric.com/embeds.html
+
 https://badge.dimensions.ai/
+
 --->
+
+
 
 <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 
+
+
 <script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+
+
 
 <script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
 
 
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const path = window.location.pathname;
+
+  const base = "https://github.io";
+
+  const match = path.match(/^\/(es|fr|de)(\/|$)/);
+
+  const lang = match ? match[1] : "en";
+
+
+
+  let file = path.replace(/^\/(es|fr|de)(\/|$)/, "/").replace(/^\//, "");
+
+  if (!file || file.endsWith("/")) file = "index.html";
+
+
+
+  const translatedPages = [
+
+    "index.html",
+
+    "publications.html",
+
+    "policy.html",
+
+    "projects.html",
+
+    "teaching.html"
+
+  ];
+
+  const targetFile = translatedPages.includes(file) ? file : "index.html";
+
+
+
+  // 1. Inject Google hreflang SEO tags
+
+  const langs = {
+
+    en: "/" + targetFile,
+
+    es: "/es/" + targetFile,
+
+    fr: "/fr/" + targetFile,
+
+    de: "/de/" + targetFile
+
+  };
+
+  Object.entries(langs).forEach(([code, p]) => {
+
+    const link = document.createElement("link");
+
+    link.rel = "alternate";
+
+    link.hreflang = code;
+
+    link.href = base + p;
+
+    document.head.appendChild(link);
+
+  });
+
+  const xdef = document.createElement("link");
+
+  xdef.rel = "alternate";
+
+  xdef.hreflang = "x-default";
+
+  xdef.href = base + "/" + targetFile;
+
+  document.head.appendChild(xdef);
+
+
+
+  // 2. Point the Language Switcher to the matching page in each language
+
+  const langTargets = {
+
+    English: "/" + targetFile,
+
+    "Español": "/es/" + targetFile,
+
+    "Français": "/fr/" + targetFile,
+
+    Deutsch: "/de/" + targetFile
+
+  };
+
+  document.querySelectorAll(".navbar-nav .dropdown-item").forEach(el => {
+
+    const txt = el.textContent.trim();
+
+    if (langTargets[txt]) {
+
+      el.setAttribute("href", langTargets[txt]);
+
+    }
+
+  });
+
+
+
+  // 3. When in ES/FR/DE, translate navbar labels and keep translated links in-language
+
+  if (lang === "en") return;
+
+
+
+  const labels = {
+
+    es: {
+
+      About: "Acerca de",
+
+      Research: "Investigación",
+
+      "Academic Papers": "Artículos Académicos",
+
+      "Policy & Op-Eds": "Política y Opinión",
+
+      Data: "Datos",
+
+      Teaching: "Docencia",
+
+      "Overview & Resources": "Resumen y Recursos",
+
+      EN: "ES"
+
+    },
+
+    fr: {
+
+      About: "À propos",
+
+      Research: "Recherche",
+
+      "Academic Papers": "Articles Académiques",
+
+      "Policy & Op-Eds": "Politique et Tribunes",
+
+      Data: "Données",
+
+      Teaching: "Enseignement",
+
+      "Overview & Resources": "Aperçu et Ressources",
+
+      EN: "FR"
+
+    },
+
+    de: {
+
+      About: "Über mich",
+
+      Research: "Forschung",
+
+      "Academic Papers": "Wissenschaftliche Arbeiten",
+
+      "Policy & Op-Eds": "Politik & Kommentare",
+
+      Data: "Daten",
+
+      Teaching: "Lehre",
+
+      "Overview & Resources": "Überblick & Ressourcen",
+
+      EN: "DE"
+
+    }
+
+  }[lang];
+
+
+
+  document.querySelectorAll(".navbar-nav a.nav-link, .navbar-nav a.dropdown-item").forEach(el => {
+
+    const txt = el.textContent.trim();
+
+    if (langTargets[txt]) return; // Leave language switcher links untouched
+
+
+
+    if (el.href) {
+
+      try {
+
+        const linkPath = new URL(el.href).pathname;
+
+        let linkFile = linkPath.replace(/^\/(es|fr|de)(\/|$)/, "/").replace(/^\//, "");
+
+        if (!linkFile || linkFile.endsWith("/")) linkFile = "index.html";
+
+        if (translatedPages.includes(linkFile)) {
+
+          el.setAttribute("href", "/" + lang + "/" + linkFile);
+
+        }
+
+      } catch (e) {}
+
+    }
+
+
+
+    if (labels[txt]) {
+
+      el.textContent = labels[txt];
+
+    }
+
+  });
+
+});
+
+</script>
+
+
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Teaching – Quarto Academic">
-<meta property="og:description" content="I teach.">
-<meta property="og:image" content="https://drganghe.github.io/quarto-academic-website-template/files/images/placeholder1.jpg">
-<meta property="og:site_name" content="Quarto Academic">
-<meta name="twitter:title" content="Teaching – Quarto Academic">
-<meta name="twitter:description" content="I teach.">
-<meta name="twitter:image" content="https://drganghe.github.io/quarto-academic-website-template/files/images/placeholder1.jpg">
+<link rel="stylesheet" href="pages.css">
+<meta property="og:title" content="Teaching &amp; Student Resources">
+<meta property="og:description" content="Academic Profile and Teaching Resources of Allison K. Mullard">
+<meta property="og:image" content="https://github.io/files/images/carpenter-profile-2025.PNG">
+<meta property="og:site_name" content="Allison K. Mullard">
+<meta name="twitter:title" content="Teaching &amp; Student Resources">
+<meta name="twitter:description" content="Academic Profile and Teaching Resources of Allison K. Mullard">
+<meta name="twitter:image" content="https://github.io/files/images/carpenter-profile-2025.PNG">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -123,7 +362,7 @@ https://badge.dimensions.ai/
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Quarto Academic</span>
+    <span class="navbar-title">Allison K. Mullard</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -132,95 +371,103 @@ https://badge.dimensions.ai/
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">About</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
-        <li>
-    <a class="dropdown-item" href="./posts.html#category=news">
- <span class="dropdown-text">News</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">About</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./posts.html#category=event">
- <span class="dropdown-text">Events</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./contact.html">
- <span class="dropdown-text">Contact</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Research</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research">    
         <li>
-    <a class="dropdown-item" href="./pub-listing.html">
- <span class="dropdown-text">Publications Listing</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./publications.html">
- <span class="dropdown-text">Publications</span></a>
+ <span class="dropdown-text">Academic Papers</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./posts.html#category=paper">
- <span class="dropdown-text">Selected Papers</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./projects.html">
- <span class="dropdown-text">Grants</span></a>
+    <a class="dropdown-item" href="./policy.html">
+ <span class="dropdown-text">Policy &amp; Op-Eds</span></a>
   </li>  
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link active" href="./teaching.html" aria-current="page"> 
-<span class="menu-text">Teaching</span></a>
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Data</span></a>
   </li>  
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-outreach" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Outreach</span>
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Teaching</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-outreach">    
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching">    
         <li>
-    <a class="dropdown-item" href="./posts.html#category=presentation">
- <span class="dropdown-text">Presentations</span></a>
+    <a class="dropdown-item" href="./teaching.html">
+ <span class="dropdown-text">Overview &amp; Resources</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./teaching-comp-gov.html">
+ <span class="dropdown-text">Comparative Government</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./teaching-eu-politics.html">
+ <span class="dropdown-text">EU Politics</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./teaching-template.html">
+ <span class="dropdown-text">Politics Research Colloquium</span></a>
   </li>  
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="./people.html"> 
-<span class="menu-text">Group</span></a>
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./files/nsf-biosketch.pdf"> 
-<span class="menu-text">CV</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-en" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">EN</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-en">    
+        <li>
+    <a class="dropdown-item" href="./index.html">
+ <span class="dropdown-text">English</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./es/index.html">
+ <span class="dropdown-text">Español</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./fr/index.html">
+ <span class="dropdown-text">Français</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./de/index.html">
+ <span class="dropdown-text">Deutsch</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/drganghe/quarto-academic-website-template" target="_blank"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/allison-k-mullard" target="_blank"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://bsky.app" target="_blank"> 
-<span class="menu-text"><i class="fa-brands fa-bluesky" aria-label="bluesky"></i></span></a>
+    <a class="nav-link" href="https://scholar.google.com/citations?user=XRUWvYgAAAAJ&amp;hl=en&amp;oi=sra" target="_blank"> 
+<span class="menu-text"><i class="ai  ai-google-scholar"></i></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0009-0001-3324-4840" target="_blank"> 
+<span class="menu-text"><i class="ai  ai-orcid"></i></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="./posts.xml" target="_blank"> <i class="bi bi-rss" role="img">
+    <a class="nav-link" href="https://www.linkedin.com/in/allison-k-mullard/" target="_blank"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
-  <div class="quarto-reader-toggle-btn">
-  <i class="bi"></i>
-  </div>
-</a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -229,78 +476,133 @@ https://badge.dimensions.ai/
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#class-1" id="toc-class-1" class="nav-link active" data-scroll-target="#class-1">Class 1</a></li>
-  <li><a href="#class-2" id="toc-class-2" class="nav-link" data-scroll-target="#class-2">Class 2</a></li>
-  <li><a href="#class-3" id="toc-class-3" class="nav-link" data-scroll-target="#class-3">Class 3</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Teaching</h1>
-<p class="subtitle lead">I teach.</p>
+
+
+
+<div class="section-header-bar">
+<h2 class="anchored">
+Teaching Overview
+</h2>
+<p><span class="section-kicker">Teaching</span></p>
 </div>
-
-
-
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<section id="class-1" class="level2">
-<h2 class="anchored" data-anchor-id="class-1">Class 1</h2>
-<div class="grid">
-<div class="g-col-12 g-col-md-2">
-<p><img src="files/images/placeholder1.jpg" class="img-fluid"></p>
+<div class="paper-entry">
+<p><strong>Approach &amp; Areas of Instruction</strong><br>
+<span class="paper-meta">Comparative Politics · European Union Politics · Empirical Research Design</span></p>
+<details open="" class="abstract-toggle">
+<summary>
+Teaching Philosophy
+</summary>
+<p>
+My teaching focuses on comparative political institutions, European integration, and empirical research design. Current Oxford students can select a course below—or use the <strong>Teaching</strong> dropdown menu in the navigation bar—to access reading lists, tutorial essay prompts, handouts, and seminar resources.
+</p>
+</details>
 </div>
-<div class="g-col-12 g-col-md-10">
-<p><a href="https://www.google.com">Fall 2024</a>, &nbsp; <a href="https://www.google.com">Fall 2023</a></p>
-<p>Class 1 introduction.</p>
+<div class="section-header-bar">
+<h2 class="anchored">
+Courses &amp; Academic Series
+</h2>
+<p><span class="section-kicker">University of Oxford</span></p>
 </div>
+<div class="paper-entry">
+<p><strong>Comparative Government 201</strong><br>
+<span class="paper-meta">University of Oxford (DPIR) · <em>FHS Paper 201 · AY 2026–27</em> · Tutor</span></p>
+<div class="paper-links">
+<p><a href="./teaching-comp-gov.html"><i class="bi bi-arrow-right-circle"></i> Course Page &amp; Tutorial Materials</a> <a href="https://unioxfordnexus-my.sharepoint.com/:b:/g/personal/lina4910_ox_ac_uk/IQA6-ImFcsb_SZesiw8Xt3HwAXEvrdde2EXuSQMssdgzHYo?e=OaTxdZ" target="_blank"><i class="bi bi-file-earmark-pdf"></i> Full DPIR Reading List (PDF)</a></p>
 </div>
-</section>
-<section id="class-2" class="level2">
-<h2 class="anchored" data-anchor-id="class-2">Class 2</h2>
-<div class="grid">
-<div class="g-col-12 g-col-md-2">
-<p><img src="files/images/placeholder2.JPG" class="img-fluid"></p>
+<details open="" class="abstract-toggle">
+<summary>
+Course Summary
+</summary>
+<p>
+Introduces the systematic, empirical analysis of domestic politics across countries and over time—covering state formation, colonialism, democratization and authoritarianism, institutional design (parties, electoral systems, executives, legislatures, federalism, judiciaries, and constitutions), and political dynamics.
+</p>
+</details>
 </div>
-<div class="g-col-12 g-col-md-10">
-<p><a href="https://www.google.com">Spring 2025</a>, &nbsp; <a href="https://www.google.com">Fall 2023</a></p>
-<p>Class 2 introduction.</p>
+<div class="paper-entry">
+<p><strong>EU Politics</strong><br>
+<span class="paper-meta">University of Oxford (DPIR) · <em>Syllabus &amp; Term Details Forthcoming</em> · Tutor</span></p>
+<div class="paper-links">
+<p><a href="./teaching-eu-politics.html"><i class="bi bi-arrow-right-circle"></i> Course Page &amp; Materials</a></p>
 </div>
+<details open="" class="abstract-toggle">
+<summary>
+Course Summary
+</summary>
+<p>
+Examines the history, institutional architecture, and policymaking dynamics of the European Union, including theories of integration, legislative bargaining, economic and environmental governance, and contemporary institutional challenges.
+</p>
+</details>
 </div>
-</section>
-<section id="class-3" class="level2">
-<h2 class="anchored" data-anchor-id="class-3">Class 3</h2>
-<div class="grid">
-<div class="g-col-12 g-col-md-2">
-<p><img src="files/images/placeholder3.JPG" class="img-fluid"></p>
+<div class="paper-entry">
+<p><strong>Politics Research Colloquium</strong><br>
+<span class="paper-meta">University of Oxford · <em>Held Termly (Michaelmas, Hilary &amp; Trinity)</em> · Organizer</span></p>
+<div class="paper-links">
+<p><a href="./teaching-template.html"><i class="bi bi-arrow-right-circle"></i> Colloquium Schedule &amp; Speakers</a></p>
 </div>
-<div class="g-col-12 g-col-md-10">
-<p><a href="https://www.google.com">Spring 2025</a>, &nbsp; <a href="https://www.google.com">Spring 2024</a></p>
-<p>Class 3 introduction.</p>
+<details open="" class="abstract-toggle">
+<summary>
+Series Overview
+</summary>
+<p>
+A termly speaker and workshop series bringing together graduate researchers and guest scholars to present ongoing work across comparative politics and related fields.
+</p>
+</details>
 </div>
+<div class="section-header-bar">
+<h2 class="anchored">
+Student Resources
+</h2>
+<p><span class="section-kicker">Advising &amp; Guides</span></p>
 </div>
+<div class="paper-entry">
+<p><strong>Office Hours &amp; Appointments</strong><br>
+<span class="paper-meta">Current Oxford Students · <em>Term-Time Schedule</em></span></p>
+<div class="paper-links">
+<p><a href="mailto:allison.carpenter@politics.ox.ac.uk"><i class="bi bi-envelope"></i> Email Me</a> <a href="https://calendly.com/allisonkmullard" target="_blank"><i class="bi bi-calendar-check"></i> Book Office Hours</a></p>
+</div>
+<details open="" class="abstract-toggle">
+<summary>
+Guidelines
+</summary>
+<p>
+My office hours are for current students only. If you would like to speak to me for another academic or professional reason, please email my Oxford work address with your inquiry.
+</p>
+</details>
+</div>
+<div class="paper-entry">
+<p><strong>Letters of Recommendation</strong><br>
+<span class="paper-meta">Graduate School, Fellowships, &amp; Internships</span></p>
+<details open="" class="abstract-toggle">
+<summary>
+How to Request a Letter
+</summary>
+<p>
+I am happy to write letters of recommendation for students I have taught in tutorials. Please contact me at least <strong>3 weeks before your earliest deadline</strong> and include: (1) your updated CV, (2) an academic transcript or collection results, (3) a brief statement of purpose or program list with deadlines, and (4) a copy of an essay or paper you wrote for my tutorials.
+</p>
+</details>
+</div>
+<div class="paper-entry">
+<p><strong>Research &amp; Methods Guides</strong><br>
+<span class="paper-meta">Oxford Libraries, Writing, Data Analysis, &amp; Citation Tools</span></p>
+<div class="paper-links">
+<p><a href="https://login.canvas.ox.ac.uk/" target="_blank"><i class="bi bi-mortarboard"></i> Oxford Canvas</a> <a href="https://solo.bodleian.ox.ac.uk/discovery/search?vid=44OXF_INST:SOLO" target="_blank"><i class="bi bi-book"></i> SOLO Library Search</a> <a href="https://gov51.mattblackwell.org/resources/gov51-r-cheatsheet-tidy/?googsrc=ai-uk" target="_blank"><i class="bi bi-code-slash"></i> RStudio Cheatsheets</a> <a href="https://libguides.bodleian.ox.ac.uk/reference-management/zotero" target="_blank"><i class="bi bi-journal-bookmark"></i> Zotero Reference Manager</a></p>
+</div>
+<details open="" class="abstract-toggle">
+<summary>
+Recommended Resources
+</summary>
+<p>
+Quick links to Oxford’s course portal and Bodleian SOLO catalog alongside tools for managing citations and conducting reproducible quantitative analysis in R.
+</p>
+</details>
+</div>
+<p>&nbsp;</p>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -354,14 +656,13 @@ https://badge.dimensions.ai/
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
         }
-      }
-      return codeEl.innerText;
+        return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -376,7 +677,7 @@ https://badge.dimensions.ai/
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("^(?:http:|https:)\/\/drganghe\.github\.io\/custom");
+        var filterRegex = new RegExp("^(?:http:|https:)\/\/allison-k-mullard\.github\.io\/custom");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -712,28 +1013,33 @@ https://badge.dimensions.ai/
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<a href="http://www.github.com">Your Name</a> ©
+Allison K. Mullard ©
 <script>document.write(new Date().getFullYear())</script>
 </div>   
     <div class="nav-footer-center">
-<p>Build on <a href="https://github.com/drganghe/quarto-academic-website-template">Quarto Academic Website Template</a> adapted by <a href="http://drganghe.github.io">Dr.&nbsp;Gang He</a></p>
-</div>
+      &nbsp;
+    </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/drganghe/quarto-academic-website-template" target="_blank">
+    <a class="nav-link" href="https://github.com/allison-k-mullard" target="_blank">
       <i class="bi bi-github" role="img">
 </i> 
     </a>
   </li>  
     <li class="nav-item">
-    <a class="nav-link" href="https://bsky.app" target="_blank">
-<p><i class="fa-brands fa-bluesky" aria-label="bluesky"></i></p>
+    <a class="nav-link" href="https://scholar.google.com/citations?user=XRUWvYgAAAAJ&amp;hl=en&amp;oi=sra" target="_blank">
+<p><i class="ai  ai-google-scholar"></i></p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0009-0001-3324-4840" target="_blank">
+<p><i class="ai  ai-orcid"></i></p>
 </a>
   </li>  
     <li class="nav-item compact">
-    <a class="nav-link" href="./posts.xml" target="_blank">
-      <i class="bi bi-rss" role="img">
+    <a class="nav-link" href="https://www.linkedin.com/in/allison-k-mullard/" target="_blank">
+      <i class="bi bi-linkedin" role="img">
 </i> 
     </a>
   </li>  

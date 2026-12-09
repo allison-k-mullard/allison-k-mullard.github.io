@@ -1,0 +1,22 @@
+<svg xmlns="http://w3.org" viewBox="0 0 120 120" width="1200" height="1200">
+  <rect width="120" height="120" fill="#FFFFFF" />
+  <g stroke="#5b6b94" stroke-width="0.85" stroke-opacity="0.55">
+    <line x1="48" y1="6" x2="48" y2="54" />
+    <line x1="48" y1="66" x2="48" y2="114" />
+    <line x1="6" y1="54" x2="42" y2="54" />
+    <line x1="54" y1="54" x2="114" y2="54" />
+  </g>
+  <g fill="none" stroke="#0f256e" stroke-width="1.85" stroke-linecap="square">
+    <polyline points="22,92 16,92 16,22 92,22 92,28" />
+    <polyline points="92,38 92,92 28,92" />
+    <polyline points="28,28 28,16 104,16 104,98 98,98" />
+    <polyline points="86,98 28,98 28,34" />
+  </g>
+  <text x="80" y="83"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22"
+        font-weight="500"
+        letter-spacing="0.8"
+        fill="#0f256e">AKM</text>
+</svg>

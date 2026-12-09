@@ -1,1 +1,278 @@
-/* css styles */
+/* ==========================================================================
+   1. EDITORIAL TYPOGRAPHY & COOL-WHITE / DEEP-NAVY PALETTE
+   ========================================================================== */
+
+@import url('https://googleapis.com');
+
+body {
+  font-family: 'Mulish', sans-serif !important;
+  font-weight: 300 !important;
+  font-size: 1.02rem;
+  line-height: 1.8 !important;
+  letter-spacing: 0.015em;
+  color: #1c2541 !important;
+  background-color: #f8faff !important;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Jost', sans-serif !important;
+  font-weight: 300 !important;
+  letter-spacing: 0.03em;
+  color: #0f256e !important;
+}
+
+/* Open, Airy Header — Flush at Top of Page, Scrolls Away Naturally */
+header#quarto-header {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  transform: none !important;
+  z-index: 20 !important;
+  background-color: #f8faff !important;
+}
+
+header#quarto-header .navbar {
+  font-family: 'Jost', sans-serif !important;
+  font-weight: 300 !important;
+  letter-spacing: 0.04em;
+  background-color: #f8faff !important;
+  border-bottom: 1px solid #e3eaf8 !important;
+  padding-top: 1.2rem !important;
+  padding-bottom: 1.2rem !important;
+}
+
+/* Make Navbar Title & Logo Static (Non-Clickable) in Deep Navy */
+header#quarto-header .navbar-brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.8rem !important;
+  font-family: 'Jost', sans-serif !important;
+  font-weight: 400 !important;
+  font-size: 1.35rem !important;
+  letter-spacing: 0.04em;
+  color: #0f256e !important;
+  pointer-events: none !important;
+  cursor: default !important;
+  text-decoration: none !important;
+}
+
+header#quarto-header .navbar-brand::before {
+  content: "" !important;
+  display: inline-block !important;
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: contain !important;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIxMCAxMCAxMDAgMTAwIj48ZyBzdHJva2U9IiM1YjZiOTQiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2Utb3BhY2l0eT0iMC44Ij48bGluZSB4MT0iNDgiIHkxPSIxMCIgeDI9IjQ4IiB5Mj0iNTQiLz48bGluZSB4MT0iNDgiIHkxPSI2NiIgeDI9IjQ4IiB5Mj0iMTEwIi8+PGxpbmUgeDE9IjEwIiB5MT0iNTQiIHgyPSI0MiIgeTI9IjU0Ii8+PGxpbmUgeDE9IjU0IiB5MT0iNTQiIHgyPSIxMTAiIHkyPSI1NCIvPjwvZz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwZjI1NmUiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0ic3F1YXJlIj48cG9seWxpbmUgcG9pbnRzPSIyMiw5MiAxNiw5MiAxNiwyMiA5MiwyMiA5MiwyOCIvPjxwb2x5bGluZSBwb2ludHM9IjkyLDM4IDkyLDkyIDI4LDkyIi8+PHBvbHlsaW5lIHBvaW50cz0iMjgsMjggMjgsMTYgMTA0LDE2IDEwNCw5OCA5OCw5OCIvPjxwb2x5bGluZSBwb2ludHM9Ijg2LDk4IDI4LDk4IDI4LDM0Ii8+PC9nPjx0ZXh0IHg9IjY5LjUiIHk9IjgwLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCBzZXJpZiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjYwMCIgbGV0dGVyLXNwYWNpbmc9IjAuMiIgZmlsbD0iIzBmMjU2ZSI+QUtNPC90ZXh0Pjwvc3ZnPg==") !important;
+}
+
+header#quarto-header .navbar-brand:hover {
+  color: #0f256e !important;
+  text-decoration: none !important;
+}
+
+/* Clickable Navigation Links & Icons */
+header#quarto-header .nav-link,
+header#quarto-header .navbar .bi,
+header#quarto-header .navbar .fa-brands,
+header#quarto-header .navbar .ai {
+  color: #1c2541 !important;
+  font-size: 0.95rem;
+}
+
+header#quarto-header .navbar .ai {
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+header#quarto-header .nav-link:hover,
+header#quarto-header .nav-link.active,
+header#quarto-header .nav-link:hover .bi,
+header#quarto-header .nav-link:hover .ai {
+  color: #0f256e !important;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+a {
+  color: #0f256e !important;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1e40af !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ==========================================================================
+   2. FULL-BLEED LEFT SIDE DARK BOTANICAL LEAVES (DESKTOP ONLY)
+   ========================================================================== */
+
+@media (min-width: 768px) {
+  body:has(.quarto-about-trestles) {
+    background-color: #f8faff !important;
+    background-image:
+      linear-gradient(to right, transparent 0%, transparent 46.5%, #f8faff 46.5%, #f8faff 100%),
+      url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzAwIDMwMCI+PGcgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTQ1IDYwIEMyMiA0MiAyNiAxNiA1MiAyMCBDNjggMzYgNjQgNTQgNDUgNjAgWiIgZmlsbD0iIzBkMjgxOCIgZmlsbC1vcGFjaXR5PSIwLjg4Ii8+PHBhdGggZD0iTTU4IDY4IEM3OCA1MCA5OCA1NiA5MCA3OCBDNzggODggNjQgODIgNTggNjggWiIgZmlsbD0iIzE0M2QyOSIgZmlsbC1vcGFjaXR5PSIwLjgyIi8+PHBhdGggZD0iTTE2MCA0MiBDMTQ4IDE4IDE2OCAyIDE4OCAxOCBDMTkyIDM4IDE3OCA0OCAxNjAgNDIgWiIgZmlsbD0iIzFiNDMzMiIgZmlsbC1vcGFjaXR5PSIwLjg1Ii8+PHBhdGggZD0iTTE0OCA1NCBDMTI0IDQ4IDExMCA2OCAxMjggODQgQzE0NiA4NCAxNTQgNzAgMTQ4IDU0IFoiIGZpbGw9IiMwZDI4MTgiIGZpbGwtb3BhY2l0eT0iMC43OCIvPjxwYXRoIGQ9Ik0yNTUgNzUgQzI0MiA1MCAyNjIgMzIgMjgyIDQ4IEMyODYgNjggMjcyIDgwIDI1NSA3NSBaIiBmaWxsPSIjMTQzZDI5IiBmaWxsLW9wYWNpdHk9IjAuODYiLz48cGF0aCBkPSJNMjQwIDg4IEMyMTYgODIgMjA0IDEwMiAyMjIgMTE4IEMyNDAgMTE4IDI0NiAxMDQgMjQwIDg4IFoiIGZpbGw9IiMyZDZhNGYiIGZpbGwtb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik05NSAxNTUgQzcyIDEzOCA3NiAxMTIgMTAyIDExNiBDMTE4IDEzMiAxMTQgMTUwIDk1IDE1NSBaIiBmaWxsPSIjMTQzZDI5IiBmaWxsLW9wYWNpdHk9IjAuOTAiLz48cGF0aCBkPSJNMTA4IDE2NSBDMTI4IDE0OCAxNDggMTU0IDE0MCAxNzYgQzEyOCAxODYgMTE0IDE4MCAxMDggMTY1IFoiIGZpbGw9IiMwZDI4MTgiIGZpbGwtb3BhY2l0eT0iMC44MCIvPjxwYXRoIGQ9Ik0yMDUgMTg1IEMxODUgMTY4IDE5MCAxNDIgMjE1IDE0NiBDMjMwIDE2MiAyMjUgMTgwIDIwNSAxODUgWiIgZmlsbD0iIzBkMjgxOCIgZmlsbC1vcGFjaXR5PSIwLjg2Ii8+PHBhdGggZD0iTTIxOCAxOTUgQzIzOCAxNzggMjU4IDE4NCAyNTAgMjA2IEMyMzggMjE2IDIyNCAyMTAgMjE4IDE5NSBaIiBmaWxsPSIjMWI0MzMyIiBmaWxsLW9wYWNpdHk9IjAuODAiLz48cGF0aCBkPSJNMzUgMjI1IEMxNSAyMDggMjAgMTgyIDQ1IDE4NiBDNjAgMjAyIDU1IDIyMCAzNSAyMjUgWiIgZmlsbD0iIzJkNmE0ZiIgZmlsbC1vcGFjaXR5PSIwLjgyIi8+PHBhdGggZD0iTTQ4IDIzNSBDNjggMjE4IDg4IDIyNCA4MCAyNDYgQzY4IDI1NiA1NCAyNTAgNDggMjM1IFoiIGZpbGw9IiMwZDI4MTgiIGZpbGwtb3BhY2l0eT0iMC44OCIvPjxwYXRoIGQ9Ik0xNTAgMjU1IEMxMzAgMjM4IDEzNSAyMTIgMTYwIDIxNiBDMTc1IDIzMiAxNzAgMjUwIDE1MCAyNTUgWiIgZmlsbD0iIzE0M2QyOSIgZmlsbC1vcGFjaXR5PSIwLjg0Ii8+PHBhdGggZD0iTTE2MyAyNjUgQzE4MyAyNDggMjAzIDI1NCAxOTUgMjc2IEMxODMgMjg2IDE2OSAyODAgMTYzIDI2NSBaIiBmaWxsPSIjMWI0MzMyIiBmaWxsLW9wYWNpdHk9IjAuNzgiLz48cGF0aCBkPSJNMjcwIDI1NSBDMjUwIDIzOCAyNTUgMjEyIDI4MCAyMTYgQzI5NSAyMzIgMjkwIDI1MCAyNzAgMjU1IFoiIGZpbGw9IiMwZDI4MTgiIGZpbGwtb3BhY2l0eT0iMC44MiIvPjxwYXRoIGQ9Ik0yNSAxMjUgQzE0IDExMCAyNCA5NiAzOCAxMDYgQzQyIDExOCAzNCAxMjYgMjUgMTI1IFoiIGZpbGw9IiMxYjQzMzIiIGZpbGwtb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik0xNzUgMTI1IEMxNjQgMTEwIDE3NCA5NiAxODggMTA2IEMxOTIgMTE4IDE4NCAxMjYgMTc1IDEyNSBaIiBmaWxsPSIjMGQyODE4IiBmaWxsLW9wYWNpdHk9IjAuNzUiLz48cGF0aCBkPSJNMTEwIDI4NSBDOTkgMjcwIDEwOSAyNTYgMTIzIDI2NiBDMTI3IDI3OCAxMTkgMjg2IDExMCAyODUgWiIgZmlsbD0iIzE0M2QyOSIgZmlsbC1vcGFjaXR5PSIwLjc2Ii8+PC9nPjwvc3ZnPg==") !important;
+    background-repeat: no-repeat, repeat !important;
+    background-position: 0 0, 0 0 !important;
+    background-size: 100% 100%, 300px 300px !important;
+    background-attachment: fixed, scroll !important;
+  }
+
+  body:has(.quarto-about-trestles) #quarto-content,
+  body:has(.quarto-about-trestles) main.content {
+    background-color: transparent !important;
+  }
+}
+
+/* ==========================================================================
+   3. FLOATING FOREGROUND PROFILE CARD & RESPONSIVE BIO COLUMN
+   ========================================================================== */
+
+div.quarto-about-trestles {
+  margin-top: 2.5rem !important;
+  margin-bottom: 2.5rem !important;
+  padding: 0 !important;
+  align-items: flex-start !important;
+  background: transparent !important;
+}
+
+div.quarto-about-trestles .about-contents {
+  background-color: transparent !important;
+  padding: 1.5rem 1.25rem 2rem 1.25rem !important;
+}
+
+@media (min-width: 768px) {
+  div.quarto-about-trestles .about-contents {
+    padding-left: 3.5rem !important;
+    padding-right: 1.5rem !important;
+    padding-top: 0.5rem !important;
+  }
+}
+
+div.quarto-about-trestles .about-entity {
+  margin: 1.5rem 1rem !important;
+  background-color: #ffffff !important;
+  padding: 2.5rem 2rem !important;
+  border-radius: 2px;
+  border: 1px solid rgba(15, 37, 110, 0.08);
+  border-top: 3px solid #0f256e;
+  box-shadow: 0 16px 38px rgba(15, 37, 110, 0.22), 0 4px 12px rgba(15, 37, 110, 0.10) !important;
+  height: fit-content !important;
+}
+
+@media (min-width: 768px) {
+  div.quarto-about-trestles .about-entity {
+    position: sticky !important;
+    top: 2.5rem !important;
+  }
+}
+
+div.quarto-about-trestles .about-image {
+  object-fit: cover !important;
+  border-radius: 50% !important;
+  border: 3px solid #eef3fc;
+  box-shadow: 0 4px 14px rgba(15, 37, 110, 0.08);
+}
+
+/* Subtitle (Row 2: Role/Title) */
+div.quarto-about-trestles .about-entity .subtitle {
+  font-family: 'Jost', sans-serif !important;
+  font-size: 1.05rem !important;
+  font-weight: 400 !important;
+  color: #0f256e !important;
+  margin-top: 0.6rem !important;
+  line-height: 1.5 !important;
+}
+
+/* Third Row (Department / University) */
+.profile-affiliation {
+  display: block;
+  margin-top: 0.75rem;
+  font-family: 'Mulish', sans-serif !important;
+  font-size: 0.88rem !important;
+  font-weight: 300 !important;
+  line-height: 1.65 !important;
+  color: #3a466b !important;
+}
+
+/* Fourth Row (Single-Line Institutional Email) */
+.profile-email {
+  display: block;
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #d5e0f7;
+  font-family: 'Mulish', sans-serif !important;
+  font-size: 0.82rem !important;
+  font-weight: 300 !important;
+  letter-spacing: 0.01em;
+}
+
+.profile-email a {
+  color: #0f256e !important;
+  text-decoration: none;
+}
+
+.profile-email a:hover {
+  color: #1e40af !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Single Institutional Website Button Below Email */
+div.quarto-about-trestles .about-entity .about-links {
+  margin-top: 1.1rem !important;
+  margin-bottom: 0 !important;
+  justify-content: center !important;
+}
+
+div.quarto-about-trestles .about-entity .about-link {
+  color: #0f256e !important;
+  border: 1px solid #cbd7f2 !important;
+  background-color: #f8faff !important;
+  font-family: 'Jost', sans-serif !important;
+  font-weight: 300 !important;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  padding: 0.4rem 1.1rem !important;
+}
+
+div.quarto-about-trestles .about-entity .about-link:hover {
+  background-color: #0f256e !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+/* ==========================================================================
+   4. CLEAN MINIMALIST FOOTER & BIO TEXT
+   ========================================================================== */
+
+.nav-footer {
+  position: relative;
+  z-index: 20;
+  border-top: 1px solid #e3eaf8 !important;
+  background-color: #f8faff !important;
+  color: #4a5578 !important;
+  font-size: 0.9rem;
+}
+
+.about-contents p {
+  font-family: 'Jost', sans-serif !important;
+  font-weight: 300 !important;
+  font-size: 1.04rem !important;
+  line-height: 1.8 !important;
+  letter-spacing: 0.02em !important;
+  color: #1c2541 !important;
+}
+
+.about-contents strong {
+  font-family: 'Jost', sans-serif !important;
+  font-weight: 500 !important;
+  color: #0f256e !important;
+}

@@ -1,0 +1,43 @@
+---
+title: 'Allison K. Mullard<span style="display: block; font-size: 0.42em; font-weight: 400; opacity: 0.85; margin-top: 0.15em; margin-bottom: 0.35em; letter-spacing: 0.02em;">(née Carpenter)</span>'
+subtitle: 'Candidata doctoral (DPhil) en Ciencia Política<br><span class="profile-affiliation">Departamento de Política y Relaciones Internacionales<br>Universidad de Oxford</span><span class="profile-email"><a href="mailto:allison.carpenter@politics.ox.ac.uk">allison.carpenter@politics.ox.ac.uk</a></span>'
+description-meta: "Perfil académico y recursos docentes de Allison K. Mullard"
+image: "../files/images/carpenter-profile-2025.PNG"
+page-navigation: false
+toc: false
+page-layout: full
+
+about:
+  id: hero-heading
+  template: trestles
+  image-width: 11em
+  image-shape: round
+  links:
+    - icon: bank
+      text: Perfil en Oxford
+      href: https://www.politics.ox.ac.uk/person/allison-k-carpenter
+      target: _blank
+---
+
+:::{#hero-heading}
+
+**Soy candidata doctoral (DPhil) en Ciencia Política** afiliada a Linacre College en la Universidad de Oxford. Mi investigación doctoral se centra en identificar los mecanismos de supervivencia que emplean las instituciones democráticas para resistir la captura iliberal y autoritaria.
+
+Mi proyecto actual analiza el caso de la Unión Europea. Mediante un enfoque de métodos mixtos, estudio las respuestas institucionales de la UE frente a la reacción contra el Pacto Verde Europeo, con especial atención a la Política Agrícola Común y las protestas agrícolas de 2024.
+
+Antes de incorporarme a Oxford, obtuve un Máster en Ciencias Sociales por la Universidad Humboldt de Berlín, un Máster en Ciencia Política por la Universidad de Carolina del Norte en Chapel Hill y una doble titulación universitaria en Política Europea y Administración de Empresas por UNC Chapel Hill y la Kenan-Flagler Business School.
+
+## Líneas de investigación
+
+- Política Europea y de la Unión Europea
+- Economía Política Comparada
+- Transiciones Democráticas Sostenibles
+
+## Formación académica
+
+- **Candidata doctoral (DPhil) en Ciencia Política**, Universidad de Oxford *(Actualidad)*
+- **Máster en Ciencias Sociales**, Universidad Humboldt de Berlín *(2025)*
+- **Máster en Ciencia Política**, Universidad de Carolina del Norte en Chapel Hill *(2024)*
+- **Grado en Política Europea**, Universidad de Carolina del Norte en Chapel Hill *(2022)*
+- **Grado en Administración de Empresas**, Kenan-Flagler Business School *(2022)*
+:::
